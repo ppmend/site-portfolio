@@ -1,0 +1,83 @@
+{
+  "intro": "Na coluna, cada prato é um projeto. Quanto mais abaixo, mais fundamento; quanto mais acima, mais refinado e recente.",
+  "invite": { "tray": 0, "short": "?", "title": "Próximo projeto: o seu?", "text": "O prato de topo está livre. Se você tem um problema de processo para resolver, vamos conversar.", "href": "#contato" },
+  "items": [
+    {
+      "id": "proj-rans",
+      "tray": 2,
+      "short": "P5",
+      "year": "2026 – atual",
+      "title": "Modelos de turbulência (RANS) em simulador SMAC próprio em C",
+      "where": "MFLab-UFU",
+      "problem": "Levar modelos de turbulência RANS para dentro de um solver escrito do zero, em vez de depender só de software comercial.",
+      "approach": "Implementação dos modelos sobre o método SMAC (Simplified Marker-and-Cell) em C, com validação em casos clássicos: cavidade com tampa deslizante e escoamento em canal.",
+      "tools": ["C", "SMAC", "RANS", "Paraview"],
+      "result": "Em andamento. Meta: publicar o código em repositório aberto para ensino e pesquisa.",
+      "images": []
+    },
+    {
+      "id": "proj-evaporadores",
+      "tray": 4,
+      "short": "P4",
+      "year": "2026",
+      "title": "Dimensionamento e especificação de evaporadores de múltiplo efeito",
+      "where": "Projeto acadêmico — coautoria: C. R. Duarte",
+      "problem": "Dimensionar evaporadores concorrentes com parâmetros reais, não só o caso idealizado.",
+      "approach": "Algoritmo genérico e iterativo que considera a Elevação do Ponto de Ebulição (EPE) do concentrado e a queda de pressão. A rotina determina temperaturas, pressões, vazões de entrada e saída em cada efeito e o consumo de vapor vivo a partir das condições de contorno.",
+      "tools": ["Balanços de massa e energia", "Métodos numéricos", "Equação de Antoine", "Programação científica"],
+      "result": "Artigo apresentado no XVI COBEQ-IC (Campinas, 2026), como primeiro autor.",
+      "images": [
+        { "img": "evaporadores-multiplos-efeitos", "alt": "Esquema de N evaporadores em série, com alimentação F, vapor de aquecimento S e correntes de vapor V e líquido L entre os efeitos.", "caption": "Arranjo de N efeitos com correntes de vapor (V) e líquido (L)." },
+        { "img": "evaporadores-algoritmo", "alt": "Fluxograma do algoritmo: inicialização das variáveis, cálculo de ΔT, solução do sistema de equações, cálculo das áreas e teste de convergência, com verificação de possibilidade física.", "caption": "Algoritmo iterativo de dimensionamento." },
+        { "img": "evaporadores-perfil-temperatura", "alt": "Gráfico da temperatura em cada efeito para arranjos de 2 a 7 efeitos.", "caption": "Perfil de temperatura por efeito (n = 2 a 7)." }
+      ]
+    },
+    {
+      "id": "proj-chassi",
+      "tray": 6,
+      "short": "P3",
+      "year": "2026",
+      "title": "Chassi tubular de veículo elétrico tipo Fórmula",
+      "where": "Tadarida E-Racing — LAMAU/UFU (Fórmula SAE)",
+      "problem": "Projetar o chassi do carro elétrico da equipe dentro do regulamento da Fórmula SAE.",
+      "approach": "Projeto completo em SolidWorks, orientado à redução de massa, à otimização da geometria estrutural, à integração de componentes em aço e alumínio e à adequação das bitolas dianteira e traseira; análise estrutural em ANSYS.",
+      "tools": ["SolidWorks", "ANSYS Mechanical", "Aço SAE 1020", "Soldagem", "Gabaritos"],
+      "result": "Chassi modelado, analisado e manufaturado pela equipe — com participação direta no corte, nos gabaritos, na soldagem e no acabamento.",
+      "images": [
+        { "img": "chassi-iso", "alt": "Modelo 3D do chassi tubular em vista isométrica, com arco principal e treliças.", "caption": "Chassi tubular — vista isométrica (SolidWorks)." },
+        { "img": "chassi-lateral", "alt": "Vista lateral do chassi tubular com círculos de referência de gabarito do piloto.", "caption": "Chassi tubular — vista lateral com gabaritos de referência." }
+      ]
+    },
+    {
+      "id": "proj-tcc",
+      "tray": 8,
+      "short": "P2",
+      "year": "2026",
+      "title": "Escoamentos incompressíveis com transferência de calor",
+      "where": "Trabalho de Conclusão de Curso",
+      "problem": "Modelar escoamentos incompressíveis com convecção natural e forçada.",
+      "approach": "Software científico próprio em C (método MAC / projeção) para resolver as equações de balanço e analisar os resultados.",
+      "tools": ["C", "MAC / projeção", "Convecção natural", "Convecção forçada", "Paraview"],
+      "result": "Base do TCC, em preparação para submissão.",
+      "images": [
+        { "img": "cfd-conveccao-natural", "alt": "Cinco quadros de 0,5 s a 10 s mostrando o campo de temperatura: uma pluma quente sobe a partir de um obstáculo quadrado aquecido e se torna instável.", "caption": "Campo de temperatura em convecção natural (0,5 s a 10 s)." }
+      ]
+    },
+    {
+      "id": "proj-gotas",
+      "tray": 10,
+      "short": "P1",
+      "year": "2024",
+      "title": "Distribuição granulométrica de gotas por visão computacional",
+      "where": "LabCAF-UFU · parceria Petrobras",
+      "problem": "A contagem de gotas em imagens de microscópio das emulsões era feita à mão.",
+      "approach": "Programa em Python com OpenCV para processar as imagens, detectar, contar e medir as gotas e montar a distribuição de tamanhos.",
+      "tools": ["Python", "OpenCV", "NumPy", "Microscopia óptica"],
+      "result": "Substituiu a análise manual das amostras e gerou artigos publicados.",
+      "images": [
+        { "img": "gotas-deteccao-opencv", "alt": "Imagem de microscopia de uma emulsão com as gotas detectadas contornadas em vermelho.", "caption": "Gotas detectadas automaticamente (contornos em vermelho)." },
+        { "img": "gotas-distribuicao", "alt": "Histograma do número de bolhas por tamanho, em micrômetros, com curva de ajuste normal.", "caption": "Distribuição de tamanhos com ajuste normal." }
+      ]
+    }
+  ]
+}

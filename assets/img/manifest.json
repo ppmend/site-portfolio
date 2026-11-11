@@ -1,0 +1,178 @@
+{
+  "perfil": {
+    "w": 1225,
+    "h": 1284,
+    "smw": 763,
+    "smh": 800,
+    "color": "#9a9ea9"
+  },
+  "contato-formula-sae": {
+    "w": 1600,
+    "h": 719,
+    "smw": 800,
+    "smh": 360,
+    "color": "#818985"
+  },
+  "lamau-equipe": {
+    "w": 1280,
+    "h": 960,
+    "smw": 800,
+    "smh": 600,
+    "color": "#23231b"
+  },
+  "lamau-pedro": {
+    "w": 1197,
+    "h": 1600,
+    "smw": 598,
+    "smh": 800,
+    "color": "#686860"
+  },
+  "lamau-competicao": {
+    "w": 1600,
+    "h": 900,
+    "smw": 800,
+    "smh": 450,
+    "color": "#60584d"
+  },
+  "lamau-carroceria": {
+    "w": 1197,
+    "h": 1600,
+    "smw": 598,
+    "smh": 800,
+    "color": "#68646c"
+  },
+  "monitoria-cinetica": {
+    "w": 1600,
+    "h": 896,
+    "smw": 800,
+    "smh": 448,
+    "color": "#6d8575"
+  },
+  "monitoria-mecflu": {
+    "w": 1600,
+    "h": 1197,
+    "smw": 800,
+    "smh": 598,
+    "color": "#709287"
+  },
+  "cobeqic-apresentacao": {
+    "w": 1200,
+    "h": 1600,
+    "smw": 600,
+    "smh": 800,
+    "color": "#87928e"
+  },
+  "cobeqic-ufu": {
+    "w": 1600,
+    "h": 1200,
+    "smw": 800,
+    "smh": 600,
+    "color": "#a49c95"
+  },
+  "comunica-ciencia-2024": {
+    "w": 1600,
+    "h": 900,
+    "smw": 800,
+    "smh": 450,
+    "color": "#8b8b7b"
+  },
+  "comunica-ciencia-2025": {
+    "w": 1600,
+    "h": 900,
+    "smw": 800,
+    "smh": 450,
+    "color": "#877773"
+  },
+  "pet-minicurso": {
+    "w": 1600,
+    "h": 1200,
+    "smw": 800,
+    "smh": 600,
+    "color": "#81817d"
+  },
+  "pet-jorneq": {
+    "w": 1600,
+    "h": 900,
+    "smw": 800,
+    "smh": 450,
+    "color": "#87837f"
+  },
+  "coco-simulador": {
+    "w": 1197,
+    "h": 1600,
+    "smw": 598,
+    "smh": 800,
+    "color": "#969692"
+  },
+  "visita-bioaroeira": {
+    "w": 1186,
+    "h": 1600,
+    "smw": 593,
+    "smh": 800,
+    "color": "#a6adad"
+  },
+  "evaporadores-algoritmo": {
+    "w": 1600,
+    "h": 549,
+    "smw": 800,
+    "smh": 275,
+    "color": "#fbfbfb"
+  },
+  "evaporadores-multiplos-efeitos": {
+    "w": 1600,
+    "h": 578,
+    "smw": 800,
+    "smh": 289,
+    "color": "#f7f7f7"
+  },
+  "chassi-iso": {
+    "w": 443,
+    "h": 343,
+    "smw": 443,
+    "smh": 343,
+    "color": "#e3e3e3"
+  },
+  "chassi-lateral": {
+    "w": 686,
+    "h": 345,
+    "smw": 686,
+    "smh": 345,
+    "color": "#e7e7e7"
+  },
+  "evaporadores-perfil-temperatura": {
+    "w": 531,
+    "h": 377,
+    "smw": 531,
+    "smh": 377,
+    "color": "#fbfbfb"
+  },
+  "cfd-conveccao-natural": {
+    "w": 874,
+    "h": 423,
+    "smw": 800,
+    "smh": 387,
+    "color": "#231b1b"
+  },
+  "gotas-deteccao-opencv": {
+    "w": 585,
+    "h": 330,
+    "smw": 585,
+    "smh": 330,
+    "color": "#876464"
+  },
+  "gotas-distribuicao": {
+    "w": 426,
+    "h": 341,
+    "smw": 426,
+    "smh": 341,
+    "color": "#e3eff7"
+  },
+  "pfd-original": {
+    "w": 1600,
+    "h": 1131,
+    "smw": 800,
+    "smh": 565,
+    "color": "#f7f7f7"
+  },
+  "_webp": true
+}

@@ -1,0 +1,78 @@
+{
+  "name": "Pedro Paulo Nogueira Mendonça",
+  "shortName": "Pedro Paulo N. Mendonça",
+  "initials": "PPNM",
+  "course": "Engenharia Química",
+  "university": "Universidade Federal de Uberlândia (UFU)",
+  "universityShort": "UFU",
+  "period": "9º período",
+  "start": "2023-01",
+  "graduation": "12/2027 (previsto)",
+  "city": "Uberlândia, MG",
+  "status": [
+    "Membro de Engenharia — Chassi e Carroceria, LAMAU / Tadarida E-Racing (Fórmula SAE)",
+    "Pesquisador Jr. em CFD no MFLab-UFU",
+    "Monitor de disciplinas da graduação"
+  ],
+  "objective": "Estágio em processos industriais → efetivação como Engenheiro Químico Jr. em indústria de processos ou consultoria de processos industriais.",
+  "purpose": "Este portfólio é uma planta. Cada etapa é uma parte da minha trajetória. Estou buscando estágio em processos industriais, com o objetivo de me tornar um engenheiro químico júnior em uma consultora ou indústria de processos. Role para acompanhar a corrente.",
+  "contacts": {
+    "email": "ppjmendonca@ufu.br",
+    "linkedin": "https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/",
+    "linkedinPublications": "https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/details/publications/",
+    "instagram": "https://www.instagram.com/pedropaulo.nm/",
+    "instagramHandle": "@pedropaulo.nm",
+    "github": "https://github.com/ppmend",
+    "lattes": "http://lattes.cnpq.br/7669064116704418",
+    "orcid": "https://orcid.org/0009-0004-4195-8298"
+  },
+  "cv": "assets/docs/Pedro-Paulo-CV-09-2026.pdf",
+  "about": [
+    "Sou estudante de Engenharia Química na UFU. Desde 2023 atuo sem interrupção em pesquisa aplicada e em projetos, o fio condutor de tudo é o mesmo: modelar, simular, construir e ensinar.",
+    "Sou curioso por modelagem e simulação de processos. Escrevo meus próprios simuladores em C para escoamentos incompressíveis e transferência de calor, uso Python para automatizar rotinas de cálculo e análise de imagens e, na equipe de Fórmula SAE, troco o teclado pela solda: modelo o chassi tubular em SolidWorks, analiso em ANSYS e ajudo a fabricá-lo em aço SAE 1020 e a laminar a carroceria em fibra de carbono."
+  ],
+  "nameplate": [
+    [
+      "Curso",
+      "Eng. Química — UFU"
+    ],
+    [
+      "Período",
+      "9º"
+    ],
+    [
+      "Previsão",
+      "12/2027"
+    ],
+    [
+      "Status",
+      "Membro de Engenharia — LAMAU (Chassi e Carroceria)"
+    ],
+    [
+      "Pesquisa",
+      "MFLab-UFU (CFD)"
+    ],
+    [
+      "Idiomas",
+      "PT nativo · EN avançado · ES básico"
+    ],
+    [
+      "Objetivo",
+      "Estágio em processos industriais"
+    ]
+  ],
+  "eventsOrganized": [
+    "Jornada em Engenharia Química — 2025",
+    "Jornada em Engenharia Química — 2026"
+  ],
+  "awards": [
+    "Medalha de Prata — OBA 2022",
+    "Menção Honrosa — Olimpíada Nacional de Ciências (MCTI) 2022",
+    "Menção Honrosa — XXIX ENAPET (apresentação de pôster)"
+  ],
+  "balance": {
+    "in": "curiosidade",
+    "out": "solvers, artigos e um chassi",
+    "acc": "aprendizado (positivo e crescente)"
+  }
+}

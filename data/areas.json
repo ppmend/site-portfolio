@@ -1,0 +1,121 @@
+{
+  "flash": {
+    "intro": "No vaso flash, a carga se separa em duas fases que vão se reencontrar mais à frente. Comigo é igual: metade do meu trabalho acontece no computador, a outra metade com as mãos, uma alimenta a outra.",
+    "vapor": {
+      "title": "Fase vapor — o lado computacional",
+      "items": [
+        "simuladores próprios em C",
+        "CFD (RANS, URANS, LES, DNS)",
+        "automação em Python",
+        "balanços de massa e energia",
+        "simulação de processos (COCO, ChemSep)"
+      ]
+    },
+    "liquid": {
+      "title": "Fase líquida — bancada e oficina",
+      "items": [
+        "reologia e filtração de fluidos de perfuração",
+        "estabilidade de emulsões: estabilidade elétrica, microscopia e distribuição granulométrica de gotas",
+        "chassi em aço SAE 1020: corte, gabaritos, solda",
+        "carroceria em fibra de carbono",
+        "docência: monitorias, aulas particulares e minicursos"
+      ]
+    }
+  },
+  "areas": [
+    {
+      "id": "processos",
+      "zone": 1,
+      "title": "Modelagem, simulação e automação de processos",
+      "text": "Balanços de massa e energia transformados em código: automatizo rotinas de cálculo e escrevi um algoritmo genérico para dimensionar evaporadores de múltiplo efeito. Uso simuladores de processo e trato os dados até virarem decisão.",
+      "tools": [
+        "Python",
+        "NumPy",
+        "OpenCV",
+        "MATLAB",
+        "Scilab",
+        "C",
+        "C#",
+        "COCO Simulator",
+        "Excel avançado",
+        "Power BI",
+        "LaTeX"
+      ],
+      "evidence": [
+        {
+          "label": "Prato: evaporadores de múltiplo efeito",
+          "href": "#proj-evaporadores"
+        },
+        {
+          "label": "Prato: distribuição de gotas por visão computacional",
+          "href": "#proj-gotas"
+        }
+      ],
+      "photos": [
+        {
+          "img": "coco-simulador",
+          "alt": "Tela do COCO Simulator com um fluxograma (trocador, vaso flash e coluna) e a tabela de correntes com pressão, temperatura, vazão e frações molares de benzeno e tolueno.",
+          "caption": "Fluxograma e tabela de correntes no COCO Simulator."
+        },
+        {
+          "img": "visita-bioaroeira",
+          "alt": "Selfie de Pedro e um colega de capacete e óculos de proteção durante visita técnica à Bioaroeira, com tanques, estruturas metálicas e tubulações da planta ao fundo.",
+          "caption": "Contato com planta real: visita à Bioaroeira."
+        }
+      ]
+    },
+    {
+      "id": "cfd",
+      "zone": 2,
+      "title": "Fluidodinâmica Computacional (CFD)",
+      "text": "Duas iniciações científicas (IME-UFU e MFLab-UFU) e o TCC nessa área. Implemento em C os métodos MAC/SMAC com projeção, aplico modelos de turbulência e acompanho estabilidade e convergência numérica. Uso ANSYS Fluent também na aerodinâmica da carroceria da Fórmula SAE.",
+      "tools": [
+        "C",
+        "RANS",
+        "URANS",
+        "LES",
+        "DNS",
+        "SMAC / MAC",
+        "ANSYS Fluent",
+        "Paraview",
+        "Convecção natural e forçada"
+      ],
+      "evidence": [
+        {
+          "label": "Prato: modelos RANS em solver SMAC próprio",
+          "href": "#proj-rans"
+        },
+        {
+          "label": "Prato: escoamentos com transferência de calor (TCC)",
+          "href": "#proj-tcc"
+        }
+      ],
+      "photos": []
+    },
+    {
+      "id": "fluidos",
+      "zone": 3,
+      "title": "Mecânica dos Fluidos e Reologia",
+      "text": "Iniciação científica em parceria com a Petrobras no LabCAF-UFU: degradação térmica, estabilidade de emulsões, filtração e reologia de fluidos de perfuração. Do outro lado do quadro, fui monitor de Fenômenos de Transporte I / Mecânica dos Fluidos, de Cinética Química e de Física Geral II.",
+      "tools": [
+        "Reometria",
+        "Filtração",
+        "Microscopia óptica",
+        "Distribuição granulométrica",
+        "OriginLab",
+        "Python + OpenCV"
+      ],
+      "evidence": [
+        {
+          "label": "Trajetória: LabCAF / Petrobras",
+          "href": "#exp-labcaf"
+        },
+        {
+          "label": "Trajetória: monitorias",
+          "href": "#exp-monitorias"
+        }
+      ],
+      "photos": []
+    }
+  ]
+}

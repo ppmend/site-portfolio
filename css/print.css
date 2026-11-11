@@ -1,0 +1,35 @@
+/* =========================================================
+   print.css — versão limpa (1–2 páginas): PFD + resumo + contatos
+   ========================================================= */
+@page { size: A4; margin: 12mm; }
+html, body { background: #fff !important; font-size: 10.5pt; }
+body { padding: 0 !important; color: #000; }
+.topbar, .sheet-zones, .minimap, .scroll-cue, .pipe, .cam, .pfd-tip, .cap-actions, .pan-hint,
+.ph, .sheet, .detail, .valve-btn, .recycle, .cta, .tb-legend, .tb-streams, .balance, dialog,
+.awards, .pub-more summary, .contact-photo, .skip-link, .redline, .flow, .fx, .unit-lede, .flash, .also, .proj-spec dt, #btn-lang { display: none !important; }
+.hero { padding: 0; }
+.hero-grid { grid-template-columns: 1fr !important; gap: 6mm; }
+.stamp, .hero-pfd { border-width: 1pt; break-inside: avoid; }
+.hero-pfd::before, .hero-pfd::after { display: none; }
+.pfd-holder { max-width: 100% !important; min-width: 0 !important; }
+.pfd-scroll { overflow: visible; }
+.unit { padding: 6mm 0 0 !important; max-width: none; }
+.unit::before { display: none; }
+.unit-head { margin-bottom: 3mm; }
+.unit-head h2 { font-size: 15pt; }
+.plate { display: none; }
+.areas, .projects, .timeline { gap: 3mm; }
+.area, .proj { padding: 0; border: 0; background: none; box-shadow: none; break-inside: avoid; }
+.area h3, .proj h3 { font-size: 11.5pt; margin: 1mm 0; }
+.timeline { padding-left: 0; } .timeline::before, .timeline::after { display: none; }
+.tl-org { font-size: 11pt; }
+.pub-more > ol { display: block !important; }
+details.pub-more > *:not(summary) { display: block; }
+.contact-btns { display: block; }
+.cbtn { display: inline-block; min-height: 0; border: 0; padding: 0 4mm 0 0; background: none !important; color: #000 !important; }
+.cbtn-copy { display: none; }
+a { color: #000; text-decoration: none; }
+.contact-more a[href^="http"]::after { content: " (" attr(href) ")"; font-size: 8pt; }
+.titleblock { margin-top: 6mm; background: none; }
+.tb-wrap { padding: 0 !important; }
+* { animation: none !important; transition: none !important; }

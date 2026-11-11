@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Quadro de estilo — símbolos do PFD</title>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,600;1,400&family=Caveat:wght@600&display=swap">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/pfd.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <style>
+    body { padding: 32px; }
+    h1 { font: 600 1.2rem var(--f-mono); margin-bottom: 1rem; }
+    .board { background: #fff; border: 1.5px solid var(--ink); padding: 16px; margin-bottom: 32px; }
+    .big { width: 2600px; }
+    .sw { display: flex; gap: 12px; margin: 1rem 0 2rem; font: 500 .8rem var(--f-mono); }
+    .sw span { display: grid; place-items: end start; width: 120px; height: 60px; padding: 6px; color: #fff; }
+  </style>
+  <script type="module">
+    import { defs } from './js/symbols.js';
+    import { renderPFD } from './js/pfd-hero.js';
+    document.body.insertAdjacentHTML('afterbegin', `<svg class="svg-defs" width="0" height="0">${defs()}</svg>`);
+    document.querySelector('#legend').innerHTML = '';
+    document.querySelector('#pfd').innerHTML = renderPFD({ mode: 'hero', uid: 'sb' });
+    document.querySelector('#mini').innerHTML = renderPFD({ mode: 'mini', uid: 'sbm' });
+  </script>
+</head>
+<body>
+  <h1>Quadro de estilo — Portfólio PFD (uso interno)</h1>
+  <div class="sw">
+    <span style="background:#111">ink #111</span><span style="background:#1F4E9E">accent #1F4E9E</span>
+    <span style="background:#C2410C">hot #C2410C</span><span style="background:#5B9BD5">CW #5B9BD5</span>
+    <span style="background:#A8625A">STEAM #A8625A</span><span style="background:#FBFAF6;color:#111;border:1px solid #111">paper</span>
+  </div>
+  <div class="board"><div id="pfd" class="big"></div></div>
+  <div class="board" style="width:240px"><div id="mini"></div></div>
+  <div id="legend"></div>
+</body>
+</html>

@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="pt-BR">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Pedro Paulo N. Mendonça — Engenharia Química · Portfólio</title>
+  <meta name="description"
+    content="Portfólio de Pedro Paulo Nogueira Mendonça, estudante de Engenharia Química na UFU (9º período), membro de engenharia na Fórmula SAE e pesquisador em CFD. Buscando estágio em processos. O site é um PFD: role para acompanhar a corrente.">
+  <meta name="color-scheme" content="light">
+  <meta name="theme-color" content="#FBFAF6">
+  <meta http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self' mailto:">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <link rel="canonical" href="https://ppmend.github.io/">
+
+  <!-- Open Graph / Twitter -->
+  <meta property="og:type" content="profile">
+  <meta property="og:locale" content="pt_BR">
+  <meta property="og:title" content="Pedro Paulo N. Mendonça — Tour pela planta">
+  <meta property="og:description"
+    content="Engenharia Química · UFU · 9º período. Fórmula SAE e CFD. Buscando estágio em processos industriais.">
+  <meta property="og:url" content="https://ppmend.github.io/">
+  <meta property="og:image" content="https://ppmend.github.io/assets/img/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="PFD do processo de separação do MCB com o nome de Pedro Paulo N. Mendonça">
+  <meta name="twitter:card" content="summary_large_image">
+
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="assets/img/icon-192.png" sizes="192x192" type="image/png">
+  <link rel="apple-touch-icon" href="assets/img/icon-192.png">
+  <link rel="manifest" href="manifest.webmanifest">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet"
+    href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:ital,wght@0,400;0,500;0,600;0,700;1,400&family=Caveat:wght@600&display=swap">
+
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/pfd.css">
+  <link rel="stylesheet" href="css/sections.css">
+  <link rel="stylesheet" href="css/print.css" media="print">
+
+  <link rel="modulepreload" href="js/pfd-hero.js">
+  <script type="module" src="js/main.js"></script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Person",
+    "name": "Pedro Paulo Nogueira Mendonça",
+    "alternateName": "Pedro Paulo N. Mendonça",
+    "jobTitle": "Estudante de Engenharia Química",
+    "description": "Estudante de Engenharia Química (UFU), membro de engenharia na Fórmula SAE (LAMAU / Tadarida E-Racing) e pesquisador júnior em CFD (MFLab-UFU). Busca estágio em processos.",
+    "email": "mailto:ppjmendonca@ufu.br",
+    "url": "https://ppmend.github.io/",
+    "image": "https://ppmend.github.io/assets/img/perfil.jpg",
+    "alumniOf": { "@type": "CollegeOrUniversity", "name": "Universidade Federal de Uberlândia", "sameAs": "https://ufu.br" },
+    "knowsAbout": ["Engenharia Química", "Fluidodinâmica Computacional", "Simulação de processos", "Transferência de calor", "Reologia", "Evaporadores de múltiplo efeito"],
+    "sameAs": [
+      "https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/",
+      "http://lattes.cnpq.br/7669064116704418",
+      "https://github.com/ppmend",
+      "https://orcid.org/0009-0004-4195-8298",
+      "https://www.instagram.com/pedropaulo.nm/"
+    ]
+  }
+  </script>
+</head>
+
+<body>
+  <a class="skip-link" href="#main" data-i18n="ui.skip">Pular para o conteúdo</a>
+
+  <!-- zonas da prancha (A–H / 1–8) -->
+  <div class="sheet-zones" aria-hidden="true">
+    <div class="zones-v zones-l">
+      <span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span>
+    </div>
+    <div class="zones-v zones-r">
+      <span>A</span><span>B</span><span>C</span><span>D</span><span>E</span><span>F</span><span>G</span><span>H</span>
+    </div>
+  </div>
+
+  <header class="topbar">
+    <div class="topbar-in">
+      <a class="brand" href="#perfil" aria-label="Início da planta — Pedro Paulo N. Mendonça">
+        <svg class="brand-mark" viewBox="0 0 24 32" aria-hidden="true">
+          <rect x="5" y="1" width="14" height="30" rx="7" />
+          <path d="M5 9h14M5 13h14M5 17h14M5 21h14M5 25h14" />
+        </svg>
+        <span class="brand-txt">P.&nbsp;P.&nbsp;N.&nbsp;Mendonça</span>
+      </a>
+      <span class="rev">Rev. 11/2026</span>
+      <div class="top-actions">
+        <button class="tbtn" id="btn-legend" type="button" aria-haspopup="dialog" aria-keyshortcuts="?"
+          data-i18n-attr="title:ui.legendTitle" title="Legenda de simbologia (atalho: ?)"><span
+            aria-hidden="true">?</span><span class="tbtn-txt" data-i18n="ui.legend">Legenda</span></button>
+        <button class="tbtn" id="btn-lang" type="button">EN</button>
+        <a class="tbtn tbtn-cv" href="assets/docs/Pedro-Paulo-CV-09-2026.pdf" download><span
+            data-i18n="ui.cvShort">Currículo</span> <span aria-hidden="true">↓</span></a>
+      </div>
+    </div>
+    <!-- utilidade CW: header contínuo no topo da página, como no desenho -->
+    <div class="cw-header" aria-hidden="true"><span>COOLING WATER — CW</span></div>
+  </header>
+
+  <main id="main" tabindex="-1">
+
+    <!-- ===================== 0 · PERFIL (HERO) ===================== -->
+    <section id="perfil" class="hero" data-sec="0" aria-labelledby="hero-title">
+      <div class="hero-grid">
+        <div class="stamp">
+          <div class="stamp-head"><span>FOLHA 1/1</span><span data-i18n="hero.sheet">PFD · PORTFÓLIO PROFISSIONAL</span>
+          </div>
+          <div class="stamp-body">
+            <p class="eyebrow"><span class="tag">FEED</span> <span data-i18n="hero.feed">Alimentação · Perfil</span></p>
+            <h1 id="hero-title">Pedro Paulo N.&nbsp;Mendonça</h1>
+            <p class="stamp-sub" data-i18n="hero.sub">Engenharia Química · UFU · 9º período</p>
+            <p class="stamp-status" data-i18n="hero.status">Membro de Engenharia no LAMAU (Fórmula SAE) · Pesquisador
+              Jr. em CFD (MFLab)</p>
+            <p class="seek"><span class="seek-dot" aria-hidden="true"></span><span data-i18n="hero.seek">Buscando
+                estágio em processos industriais</span></p>
+            <p class="purpose" data-i18n="hero.purpose">Este portfólio é uma planta. Cada equipamento é uma parte da
+              minha trajetória. Estou buscando estágio em processos industriais, com o objetivo de me tornar um
+              engenheiro químico júnior em uma consultora ou indústria de processos. Role para acompanhar a corrente.
+            </p>
+            <div class="cta">
+              <a class="btn btn-hot" href="#contato"><span data-i18n="ui.talk">Vamos conversar</span> <span
+                  aria-hidden="true">→</span></a>
+              <a class="btn" href="assets/docs/Pedro-Paulo-CV-09-2026.pdf" download><span data-i18n="ui.cv">Baixar
+                  currículo (PDF)</span> <span aria-hidden="true">↓</span></a>
+            </div>
+          </div>
+          <div class="stamp-data">
+            <p class="stamp-data-h" data-i18n="hero.data">Dados de projeto</p>
+            <dl class="counters" id="counters"></dl>
+          </div>
+        </div>
+
+        <figure id="hero-pfd" class="hero-pfd">
+          <div class="pfd-scroll" tabindex="0" aria-label="PFD da planta — role horizontalmente no celular">
+            <div class="pfd-holder">
+              <img class="pfd-original" data-src="assets/img/pfd-original.jpg" width="1600" height="1131"
+                alt="Digitalização do PFD original desenhado à mão pelo Pedro: separação do monoclorobenzeno com trocador, flash, absorvedor, misturador, tratador, coluna de destilação, condensador, refervedor, resfriador, bomba e splitters.">
+              <noscript><img src="assets/img/pfd-original.jpg" width="1600" height="1131"
+                  alt="PFD original desenhado à mão: processo de separação do monoclorobenzeno (MCB)."></noscript>
+            </div>
+          </div>
+          <div class="pfd-tip" role="status" hidden></div>
+          <figcaption>
+            <span class="cap-src">MCB Separation Process — PFD · <span data-i18n="hero.base">base: Seider, Seader &amp;
+                Lewin, <i>Process Design Principles</i></span></span>
+            <span class="cap-actions">
+              <button class="tbtn" id="btn-sketch" type="button" aria-pressed="false" data-i18n="hero.sketchBtn">Ver
+                como foi desenhado</button>
+              <span class="sketch-cap hand" data-i18n="hero.sketchCap">Este PFD nasceu à mão —> do caderno para o
+                código.</span>
+            </span>
+            <span class="pan-hint" aria-hidden="true" data-i18n="hero.pan">arraste para percorrer a planta →</span>
+          </figcaption>
+        </figure>
+      </div>
+      <a class="scroll-cue" href="#sobre">
+        <svg viewBox="0 0 16 40" aria-hidden="true">
+          <path d="M8 0v34" />
+          <path class="ah" d="M3 29l5 9 5-9z" />
+        </svg>
+        <span data-i18n="hero.cue">Role para acompanhar a corrente</span>
+      </a>
+    </section>
+
+    <noscript>
+      <div class="noscript">
+        <h2>Versão em texto</h2>
+        <p><strong>Pedro Paulo Nogueira Mendonça</strong> — Engenharia Química, UFU (9º período, formatura prevista
+          12/2027). Membro de Engenharia — Chassi e Carroceria na Tadarida E-Racing / LAMAU (Fórmula SAE) e Pesquisador
+          Jr. em CFD no MFLab-UFU. Objetivo: estágio em processos, com efetivação como Engenheiro Químico Jr.</p>
+        <h3>Atuação</h3>
+        <ul>
+          <li>Modelagem, simulação e automação de processos — Python, MATLAB, Scilab, C/C#, COCO Simulator, Excel/Power
+            BI.</li>
+          <li>Fluidodinâmica Computacional — RANS, URANS, LES, DNS; solver próprio em C (SMAC/MAC); ANSYS Fluent,
+            Paraview.</li>
+          <li>Mecânica dos Fluidos e Reologia — IC com a Petrobras no LabCAF-UFU; monitorias.</li>
+        </ul>
+        <h3>Trajetória</h3>
+        <ul>
+          <li>05/2026 – atual · Tadarida E-Racing (LAMAU/UFU) · Membro de Engenharia — Chassi, Carroceria e
+            Aerodinâmica.</li>
+          <li>03/2026 – atual · MFLab-UFU · Pesquisador Jr. — CFD.</li>
+          <li>01/2025 – 01/2026 · IME-UFU · Pesquisador Jr. — Métodos Numéricos e Transferência de Calor.</li>
+          <li>09/2023 – 02/2026 · PET Engenharia Química · Membro de Marketing e Projetos.</li>
+          <li>11/2023 – 11/2024 · LabCAF-UFU (parceria Petrobras) · Pesquisador Jr. — Fluidos de Perfuração.</li>
+          <li>Monitorias: Fenômenos de Transporte I / Mecânica dos Fluidos, Cinética Química, Física Geral II.</li>
+        </ul>
+        <h3>Projetos</h3>
+        <ul>
+          <li>Modelos RANS em solver SMAC próprio em C (2026 – atual).</li>
+          <li>Evaporadores de múltiplo efeito com EPE e queda de pressão (2026) — COBEQ-IC 2026.</li>
+          <li>Chassi tubular de veículo elétrico tipo Fórmula (2026).</li>
+          <li>Escoamentos incompressíveis com transferência de calor — TCC (2026).</li>
+          <li>Distribuição granulométrica de gotas por visão computacional (2024).</li>
+        </ul>
+        <p>Publicações completas no <a href="http://lattes.cnpq.br/7669064116704418">Lattes</a>.</p>
+      </div>
+    </noscript>
+
+    <div class="process" id="process">
+      <div class="pipe" aria-hidden="true"><span class="pipe-fill"></span></div>
+
+      <!-- ===================== 1 · SOBRE (E-101) ===================== -->
+      <section id="sobre" class="unit unit--sobre" data-sec="1" data-stream="2" aria-labelledby="h-sobre">
+        <header class="unit-head">
+          <p class="plate"><span class="plate-tag">E-101</span><span class="plate-name" data-i18n="plate.sobre">Trocador
+              de calor de alimentação · feed heater</span></p>
+          <h2 id="h-sobre" data-i18n="sec.sobre">Sobre mim</h2>
+          <p class="unit-lede" data-i18n="lede.sobre">Antes de separar, condicionar a carga: aquecer a corrente até o
+            ponto certo. Aqui está quem eu sou e de onde parto.</p>
+        </header>
+        <div class="sobre-grid">
+          <div class="cam cam--wide" data-cam="sobre"></div>
+          <figure class="detail" id="detail-a">
+            <div class="detail-frame" id="portrait"></div>
+            <figcaption><span class="detail-tag">DET. A</span> <span data-i18n="sobre.detail">Pedro Paulo · escala
+                1:1</span></figcaption>
+          </figure>
+          <div class="prose" id="about-text"></div>
+          <aside class="nameplate" aria-labelledby="np-h">
+            <p class="np-h" id="np-h"><span>NAMEPLATE</span><span>E-101</span></p>
+            <dl id="nameplate"></dl>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ===================== 2 · ATUAÇÃO (V-101 → T-101) ===================== -->
+      <section id="atuacao" class="unit unit--atuacao" data-sec="2" data-stream="3" aria-labelledby="h-atuacao">
+        <header class="unit-head">
+          <p class="plate"><span class="plate-tag">V-101</span><span class="plate-tag">T-101</span><span
+              class="plate-name" data-i18n="plate.atuacao">Vaso flash → absorvedor recheado</span></p>
+          <h2 id="h-atuacao" data-i18n="sec.atuacao">Atuação</h2>
+        </header>
+        <div class="split-grid">
+          <div class="cam cam--tall sticky" data-cam="atuacao"></div>
+          <div class="split-content">
+            <div class="flash" id="flash"></div>
+            <div class="areas" id="areas"></div>
+          </div>
+        </div>
+      </section>
+
+      <!-- ===================== 3 · TRAJETÓRIA (M-101 + V-102) ===================== -->
+      <section id="trajetoria" class="unit unit--trajetoria" data-sec="3" data-stream="7"
+        aria-labelledby="h-trajetoria">
+        <header class="unit-head">
+          <p class="plate"><span class="plate-tag">M-101</span><span class="plate-tag">V-102</span><span
+              class="plate-name" data-i18n="plate.trajetoria">Misturador + tratador</span></p>
+          <h2 id="h-trajetoria" data-i18n="sec.trajetoria">Trajetória</h2>
+          <p class="unit-lede" id="timeline-intro"></p>
+        </header>
+        <div class="cam cam--banner" data-cam="trajetoria"></div>
+        <ol class="timeline" id="timeline"></ol>
+        <div class="also" id="also"></div>
+      </section>
+
+      <!-- ===================== 4 · PROJETOS (T-102) ===================== -->
+      <section id="projetos" class="unit unit--projetos" data-sec="4" data-stream="9" aria-labelledby="h-projetos">
+        <header class="unit-head">
+          <p class="plate"><span class="plate-tag">T-102</span><span class="plate-name"
+              data-i18n="plate.projetos">Coluna de destilação · um prato por projeto</span></p>
+          <h2 id="h-projetos" data-i18n="sec.projetos">Projetos</h2>
+          <p class="unit-lede" id="projects-intro"></p>
+        </header>
+        <div class="split-grid split-grid--col">
+          <div class="cam cam--column sticky" data-cam="projetos"></div>
+          <div class="projects" id="projects"></div>
+        </div>
+      </section>
+
+      <!-- ===================== 5 · PUBLICAÇÕES (E-102 + S-101 → BENZENE) ===================== -->
+      <section id="publicacoes" class="unit unit--publicacoes" data-sec="5" data-stream="11"
+        aria-labelledby="h-publicacoes">
+        <header class="unit-head">
+          <p class="plate"><span class="plate-tag">E-102</span><span class="plate-tag">S-101</span><span
+              class="plate-name" data-i18n="plate.publicacoes">Condensador + splitter → produto de topo</span></p>
+          <h2 id="h-publicacoes" data-i18n="sec.publicacoes">Publicações</h2>
+          <p class="unit-lede" id="pubs-intro"></p>
+        </header>
+        <div class="pubs-grid">
+          <div class="cam cam--wide" data-cam="publicacoes"></div>
+          <div class="pubs" id="pubs"></div>
+        </div>
+        <div class="awards" id="awards"></div>
+      </section>
+
+      <!-- ===================== 6 · CONTATO (E-103 → E-104 → P-101 → S-102 → MCB) ===================== -->
+      <section id="contato" class="unit unit--contato" data-sec="6" data-stream="16" aria-labelledby="h-contato">
+        <header class="unit-head">
+          <p class="plate"><span class="plate-tag">E-103</span><span class="plate-tag">E-104</span><span
+              class="plate-tag">P-101</span><span class="plate-tag">S-102</span><span class="plate-name"
+              data-i18n="plate.contato">Refervedor → resfriador → bomba → produto de fundo (MCB)</span></p>
+          <h2 id="h-contato" data-i18n="contato.title">Vamos conversar</h2>
+        </header>
+        <div class="contact-grid">
+          <div class="contact-main">
+            <p class="contact-msg" data-i18n="contato.msg" data-i18n-html>Quer falar comigo sobre algum projeto, vaga ou
+              contratação? Me chame por <strong>e-mail</strong> ou <strong>LinkedIn</strong>.<br>
+              Quer trocar uma ideia e fazer amizade? Então me segue no <strong>Instagram</strong>!</p>
+            <div class="contact-btns">
+              <div class="cbtn-group">
+                <a class="cbtn cbtn-hot" id="mailto"
+                  href="mailto:ppjmendonca@ufu.br?subject=Contato%20via%20portf%C3%B3lio%20%E2%80%94%20vaga%2Fprojeto&amp;body=Ol%C3%A1%2C%20Pedro!%0A%0A">
+                  <span class="cbtn-k">E-mail</span><span class="cbtn-v">ppjmendonca@ufu.br</span>
+                </a>
+                <button class="cbtn-copy" id="copy-email" type="button" data-email="ppjmendonca@ufu.br"
+                  data-i18n="ui.copy">Copiar e-mail</button>
+              </div>
+              <a class="cbtn" href="https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/"
+                target="_blank" rel="noopener noreferrer">
+                <span class="cbtn-k">LinkedIn</span><span class="cbtn-v">Pedro Paulo Nogueira Mendonça</span>
+              </a>
+              <a class="cbtn" href="https://www.instagram.com/pedropaulo.nm/" target="_blank" rel="noopener noreferrer">
+                <span class="cbtn-k">Instagram</span><span class="cbtn-v">@pedropaulo.nm</span>
+              </a>
+            </div>
+            <ul class="contact-more">
+              <li><a href="https://github.com/ppmend" target="_blank" rel="noopener noreferrer">GitHub · ppmend</a></li>
+              <li><a href="http://lattes.cnpq.br/7669064116704418" target="_blank" rel="noopener noreferrer">Currículo
+                  Lattes</a></li>
+              <li><a href="https://orcid.org/0009-0004-4195-8298" target="_blank" rel="noopener noreferrer">ORCID ·
+                  0009-0004-4195-8298</a></li>
+              <li><a href="assets/docs/Pedro-Paulo-CV-09-2026.pdf" download data-i18n="ui.cv">Baixar currículo (PDF)</a>
+              </li>
+            </ul>
+          </div>
+          <figure class="contact-photo">
+            <div class="photo-frame" id="contact-photo"></div>
+            <figcaption id="contact-photo-cap">Fórmula SAE Brasil 2026 — se for para falar de engenharia, pode me
+              chamar.</figcaption>
+          </figure>
+        </div>
+        <div class="cam cam--banner cam--contato" data-cam="contato"></div>
+        <a class="recycle" href="#perfil">
+          <svg viewBox="0 0 40 60" aria-hidden="true">
+            <path d="M20 58V8" />
+            <path class="ah" d="M14 14l6-11 6 11z" />
+          </svg>
+          <span><b data-i18n="contato.recycle">Corrente 20 · reciclo</b> <span data-i18n="contato.recycle2">conversa
+              abre nova conversa — voltar ao início da planta</span></span>
+        </a>
+      </section>
+    </div>
+  </main>
+
+  <!-- ===================== RODAPÉ = CARIMBO ===================== -->
+  <footer class="titleblock" id="rodape">
+    <div class="tb-wrap">
+      <section class="tb-legend" aria-labelledby="legend-h">
+        <h2 id="legend-h" class="tb-h" data-i18n="footer.legend">Legenda de simbologia</h2>
+        <div id="legend"></div>
+      </section>
+      <section class="tb-streams" aria-labelledby="streams-h">
+        <h2 id="streams-h" class="tb-h" data-i18n="footer.streams">Tabela de correntes</h2>
+        <div class="table-wrap" tabindex="0" role="region" aria-labelledby="streams-h">
+          <table id="streams-table"></table>
+        </div>
+      </section>
+      <p class="balance" id="balance"></p>
+      <div class="tb-block" role="group" aria-label="Carimbo da prancha">
+        <div class="tb-cell tb-cell--wide"><span class="k" data-i18n="tb.project">Projeto</span><span
+            class="v">Portfólio Profissional — Tour pela planta</span></div>
+        <div class="tb-cell"><span class="k" data-i18n="tb.by">Desenhado por</span><span class="v">P. P. N.
+            Mendonça</span></div>
+        <div class="tb-cell"><span class="k" data-i18n="tb.rev">Revisão</span><span class="v">Rev. 11/2026</span></div>
+        <div class="tb-cell"><span class="k" data-i18n="tb.scale">Escala</span><span class="v">1:1</span></div>
+        <div class="tb-cell"><span class="k" data-i18n="tb.sheet">Folha</span><span class="v">1/1</span></div>
+        <div class="tb-cell"><span class="k" data-i18n="tb.base">Referência</span><span class="v">Seider, Seader &amp;
+            Lewin</span></div>
+        <div class="tb-cell"><span class="k" data-i18n="tb.contact">Contato</span><span class="v"><a
+              href="mailto:ppjmendonca@ufu.br">ppjmendonca@ufu.br</a></span></div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ===================== MINI-PFD (menu) ===================== -->
+  <nav class="minimap" id="minimap" aria-label="Mapa da planta">
+    <div class="mm-svg" id="mm-svg"></div>
+    <div class="mm-bar">
+      <span class="mm-now" id="mm-now" aria-live="off"><span class="tag">FEED</span> Perfil</span>
+      <button class="mm-toggle" id="mm-toggle" type="button" aria-expanded="false" aria-controls="mm-list"><span
+          data-i18n="ui.index">Índice</span></button>
+    </div>
+    <ol class="mm-list" id="mm-list" hidden>
+      <li><a href="#perfil"><span class="tag">FEED</span><span data-i18n="sec.perfil">Perfil</span></a></li>
+      <li><a href="#sobre"><span class="tag">E-101</span><span data-i18n="sec.sobre">Sobre mim</span></a></li>
+      <li><a href="#atuacao"><span class="tag">T-101</span><span data-i18n="sec.atuacao">Atuação</span></a></li>
+      <li><a href="#trajetoria"><span class="tag">M-101</span><span data-i18n="sec.trajetoria">Trajetória</span></a>
+      </li>
+      <li><a href="#projetos"><span class="tag">T-102</span><span data-i18n="sec.projetos">Projetos</span></a></li>
+      <li><a href="#publicacoes"><span class="tag">E-102</span><span data-i18n="sec.publicacoes">Publicações</span></a>
+      </li>
+      <li><a href="#contato"><span class="tag">P-101</span><span data-i18n="sec.contato">Contato</span></a></li>
+    </ol>
+  </nav>
+
+  <dialog class="lightbox" id="lightbox" aria-labelledby="lb-cap">
+    <figure>
+      <img id="lb-img" alt="">
+      <figcaption id="lb-cap"></figcaption>
+    </figure>
+    <div class="lb-nav">
+      <button type="button" class="tbtn" id="lb-prev" aria-label="Foto anterior">←</button>
+      <span id="lb-count" class="lb-count"></span>
+      <button type="button" class="tbtn" id="lb-next" aria-label="Próxima foto">→</button>
+      <button type="button" class="tbtn" id="lb-close" aria-label="Fechar">Fechar ✕</button>
+    </div>
+  </dialog>
+
+  <dialog class="legend-dialog" id="legend-dialog" aria-labelledby="ld-h">
+    <h2 id="ld-h" data-i18n="footer.legend">Legenda de simbologia</h2>
+    <div id="legend-dialog-body"></div>
+    <p class="ld-hint"><kbd>?</kbd> <span data-i18n="ui.legendHint">abre e fecha esta legenda</span> · <kbd>Esc</kbd>
+    </p>
+    <button type="button" class="tbtn" id="ld-close" data-i18n="ui.close">Fechar</button>
+  </dialog>
+
+  <p class="sr-only" id="live" aria-live="polite"></p>
+</body>
+
+</html>

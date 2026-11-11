@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="robots" content="noindex">
+  <title>Conversor WebP (dev)</title>
+  <style>body{font:14px/1.5 ui-monospace,Consolas,monospace;padding:24px;background:#FBFAF6}button{font:inherit;padding:.5em 1em}</style>
+</head>
+<body>
+  <h1>Conversor JPG → WebP (uso local)</h1>
+  <p>Requer o servidor de desenvolvimento com escrita habilitada:<br>
+  <code>powershell -ExecutionPolicy Bypass -File scripts\serve.ps1 -AllowWebpWrite</code><br>
+  e abrir <code>http://127.0.0.1:8080/scripts/to-webp.html</code>. O .NET não codifica WebP; o navegador sim.</p>
+  <button id="go" type="button">Converter tudo</button>
+  <pre id="log"></pre>
+  <script type="module">
+    const log = (m) => { document.querySelector('#log').textContent += m + '\n'; };
+    async function conv(src, dest, q = 0.8) {
+      const img = new Image(); img.src = src; await img.decode();
+      const c = new OffscreenCanvas(img.naturalWidth, img.naturalHeight);
+      c.getContext('2d').drawImage(img, 0, 0);
+      const blob = await c.convertToBlob({ type: 'image/webp', quality: q });
+      if (blob.type !== 'image/webp') throw new Error('navegador sem codificador WebP');
+      const r = await fetch(dest, { method: 'PUT', body: blob });
+      if (!r.ok) throw new Error(`PUT ${dest}: ${r.status}`);
+      return blob.size;
+    }
+    document.querySelector('#go').addEventListener('click', async () => {
+      const man = await (await fetch('/assets/img/manifest.json', { cache: 'no-cache' })).json();
+      let total = 0;
+      for (const name of Object.keys(man).filter((k) => !k.startsWith('_'))) {
+        for (const suf of ['', '-sm']) {
+          const s = await conv(`/assets/img/${name}${suf}.jpg`, `/assets/img/${name}${suf}.webp`);
+          total += s; log(`${name}${suf}.webp  ${(s / 1024).toFixed(0)} KB`);
+        }
+      }
+      man._webp = true;
+      const r = await fetch('/assets/img/manifest.json', { method: 'PUT', body: JSON.stringify(man, null, 2) });
+      log(r.ok ? `manifest atualizado (_webp: true). Total WebP: ${(total / 1024).toFixed(0)} KB` : 'falha ao gravar manifest');
+      document.title = 'WEBP OK';
+    });
+  </script>
+</body>
+</html>

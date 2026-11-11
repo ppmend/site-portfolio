@@ -1,0 +1,25 @@
+{
+  "note": "Tabela de correntes (estilo Seider). Os números batem com os losangos do PFD em js/pfd-hero.js (STREAMS).",
+  "items": [
+    { "n": 1,  "from": "FEED",  "to": "E-101",   "carries": "Perfil: curiosidade + formação",                 "href": "#perfil" },
+    { "n": 2,  "from": "E-101", "to": "V-101",   "carries": "Sobre mim — a carga já aquecida",              "href": "#sobre" },
+    { "n": 3,  "from": "V-101", "to": "T-101",   "carries": "Fase vapor: o lado computacional",              "href": "#atuacao" },
+    { "n": 4,  "from": "V-101", "to": "M-101",   "carries": "Fase líquida: bancada e oficina",               "href": "#atuacao" },
+    { "n": 5,  "from": "T-101", "to": "HCl",     "carries": "Gás de topo: o que não agrega sai pelo vent",   "href": "#atuacao" },
+    { "n": 6,  "from": "T-101", "to": "M-101",   "carries": "As 3 áreas de atuação, absorvidas",             "href": "#atuacao" },
+    { "n": 7,  "from": "M-101", "to": "V-102",   "carries": "Trajetória: experiências misturadas",           "href": "#trajetoria" },
+    { "n": 8,  "from": "V-102", "to": "HCl",     "carries": "Vent: arestas aparadas a cada ciclo",           "href": "#trajetoria" },
+    { "n": 9,  "from": "V-102", "to": "T-102",   "carries": "Trajetória tratada, pronta para a coluna",      "href": "#trajetoria" },
+    { "n": 10, "from": "T-102", "to": "E-102",   "carries": "Vapor de topo: o trabalho mais refinado",      "href": "#projetos" },
+    { "n": 11, "from": "E-102", "to": "S-101",   "carries": "Condensado: resultados postos no papel",        "href": "#publicacoes" },
+    { "n": 12, "from": "S-101", "to": "T-102",   "carries": "Refluxo: cada artigo volta como base de projeto","href": "#projetos" },
+    { "n": 13, "from": "S-101", "to": "BENZENE", "carries": "Publicações",                                   "href": "#publicacoes" },
+    { "n": 14, "from": "T-102", "to": "E-103",   "carries": "Fundo da coluna: os fundamentos",               "href": "#projetos" },
+    { "n": 15, "from": "E-103", "to": "T-102",   "carries": "Vapor de retorno: energia de volta à coluna",   "href": "#projetos" },
+    { "n": 16, "from": "E-103", "to": "E-104",   "carries": "Corrente quente, a caminho do contato",         "href": "#contato" },
+    { "n": 17, "from": "E-104", "to": "P-101",   "carries": "Resfriada: conversa calma e direta",            "href": "#contato" },
+    { "n": 18, "from": "P-101", "to": "S-102",   "carries": "Bombeada até você",                             "href": "#contato" },
+    { "n": 19, "from": "S-102", "to": "MCB",     "carries": "Contato — Vamos conversar",                     "href": "#contato" },
+    { "n": 20, "from": "S-102", "to": "T-101",   "carries": "Reciclo: conversa abre nova conversa",          "href": "#perfil" }
+  ]
+}

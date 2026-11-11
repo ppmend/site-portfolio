@@ -1,0 +1,17 @@
+{
+  "intro": "O produto de topo é o que sai leve e destilado para o mundo. Ranqueei as publicações da mais relevante para a mais distante da minha meta (processos, CFD e fluidos). As três primeiras são a fração leve.",
+  "lightCount": 3,
+  "items": [
+    { "rank": 1, "title": "Projeto de evaporadores de múltiplo efeito com influência da pressão e EPE", "authors": "Mendonça, P. P. N.; Duarte, C. R.", "venue": "XVI COBEQ-IC", "place": "Campinas", "year": 2026, "role": "1º autor", "tag": "processos" },
+    { "rank": 2, "title": "Estudo numérico da equação do calor com termo fonte e condutividade não uniforme", "authors": "Mendonça; Figueiredo", "venue": "25ª SEMAT / 15ª SEMEST — IME-UFU", "year": 2025, "role": "1º autor", "tag": "CFD / numérico" },
+    { "rank": 3, "title": "Análise microscópica e reológica da estabilidade de fluidos de perfuração sintético", "authors": "Carvalho; Mendonça; et al.", "venue": "XV COBEQ-IC", "place": "Seropédica", "year": 2024, "role": "coautor", "tag": "fluidos" },
+    { "rank": 4, "title": "Estudo da estabilidade de fluido de perfuração de base olefínica", "authors": "Mendonça; Carvalho; et al.", "venue": "41º Congresso Brasileiro de Sistemas Particulados", "place": "São Cristóvão (SE)", "year": 2024, "role": "1º autor", "tag": "fluidos" },
+    { "rank": 5, "title": "Estudo da estabilidade de emulsões inversas de base olefínica com base no teor de cal e velocidade de agitação", "authors": "Carvalho; Mendonça; et al.", "venue": "XXVI Jornada em Engenharia Química — UFU", "year": 2025, "role": "coautor", "tag": "fluidos" },
+    { "rank": 6, "title": "Mecânica dos fluidos: da previsão do tempo ao chute curvo do Roberto Carlos", "authors": "Mendonça; Figueiredo", "venue": "V Comunica Ciência", "year": 2025, "role": "1º autor", "tag": "divulgação" },
+    { "rank": 7, "title": "Estudo de fluidos de perfuração de poços de petróleo", "authors": "Mendonça; Carvalho", "venue": "IV Comunica Ciência", "year": 2024, "role": "1º autor", "tag": "divulgação" },
+    { "rank": 8, "title": "E se houvesse rotatividade entre docentes nas disciplinas do ensino superior?", "authors": "coautoria", "venue": "Observatorium: Revista Eletrônica de Geografia, v. 17, p. 119–126", "year": 2026, "role": "coautor", "tag": "artigo" },
+    { "rank": 9, "title": "PET Engenharia Química: PET ensinando o ABC e seu impacto social", "authors": "coautoria", "venue": "Capítulo de livro — EDUFRPE, p. 375–380", "year": 2024, "role": "coautor", "tag": "capítulo" },
+    { "rank": 10, "title": "Desenvolvimento da relação professor-aluno através de atividades extraclasse", "authors": "coautoria", "venue": "XXIX ENAPET", "year": null, "role": "coautor", "tag": "pôster", "note": "menção honrosa" },
+    { "rank": 11, "title": "Impacto dos minicursos no desempenho de discentes em disciplinas introdutórias de Engenharia Química", "authors": "coautoria", "venue": "VI Encontro do PET-UFU", "year": 2023, "role": "coautor", "tag": "PET" }
+  ]
+}

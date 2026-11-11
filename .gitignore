@@ -1,0 +1,7 @@
+# Fotos originais (≈30 MB) — regenere assets/img com scripts/optimize-images.ps1
+assets-raw/
+# Documentos de referência (o CV e o Lattes contêm telefone). Remova esta linha se o repositório for privado.
+reference/
+.claude/
+Thumbs.db
+.DS_Store

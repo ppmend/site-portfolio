@@ -1,0 +1,56 @@
+/* =========================================================
+   tokens.css — prancha de engenharia (sempre clara)
+   ========================================================= */
+:root {
+  color-scheme: light;
+
+  /* papel e tinta */
+  --paper: #FBFAF6;
+  --paper-2: #F4F2EA;          /* faixas / nameplates */
+  --white: #FFFFFF;
+  --ink: #111111;              /* linhas de processo, títulos */
+  --ink-2: #2B2B29;            /* texto corrido (15.6:1) */
+  --muted: #55554F;            /* texto secundário (7.2:1 sobre --paper) */
+  --hair: #CFCBBF;             /* fios de tabela */
+  --grid-minor: rgba(0, 0, 0, .035);
+  --grid-major: rgba(0, 0, 0, .06);
+
+  /* acentos */
+  --accent: #1F4E9E;           /* azul-tinta: corrente ativa (8.0:1) */
+  --accent-soft: #E3EAF6;
+  --hot: #C2410C;              /* laranja de segurança: CTA / redline (4.9:1) */
+  --hot-soft: #FBE9DF;
+
+  /* utilidades */
+  --cw: #5B9BD5;
+  --steam: #A8625A;
+
+  /* tipografia */
+  --f-sans: "IBM Plex Sans", "Segoe UI", system-ui, -apple-system, Roboto, Arial, sans-serif;
+  --f-mono: "IBM Plex Mono", ui-monospace, "Cascadia Mono", Consolas, "SFMono-Regular", Menlo, monospace;
+  --f-hand: "Caveat", "Segoe Print", "Bradley Hand", cursive;
+
+  --fs-xs: .75rem;     /* 12 */
+  --fs-sm: .875rem;    /* 14 */
+  --fs-base: 1.0625rem;/* 17 */
+  --fs-md: 1.25rem;
+  --fs-lg: clamp(1.5rem, 1.1rem + 1.4vw, 2.1rem);
+  --fs-xl: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem);
+
+  /* espaço (grade de 8) */
+  --s1: .25rem; --s2: .5rem; --s3: .75rem; --s4: 1rem; --s5: 1.5rem;
+  --s6: 2rem;   --s7: 3rem;  --s8: 4.5rem; --s9: 7rem;
+
+  /* traço (unidades SVG / px) */
+  --w-proc: 2.5;
+  --w-eq: 1.5;
+  --w-util: 1.2;
+
+  --radius: 2px;
+  --header-h: 52px;
+  --gutter: clamp(16px, 4vw, 56px);
+  --pipe-x: clamp(14px, 2.4vw, 34px);
+  --maxw: 1240px;
+
+  --ease: cubic-bezier(.2, .7, .2, 1);
+}

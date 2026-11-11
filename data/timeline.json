@@ -1,0 +1,133 @@
+{
+  "intro": "No misturador, correntes de origens diferentes viram uma só. No tratador, o que não serve sai pelo vent e a corrente segue limpa para a coluna. Abaixo, cada experiência é uma válvula da linha — do ciclo mais recente ao mais antigo.",
+  "items": [
+    {
+      "id": "exp-lamau",
+      "period": "05/2026 – atual",
+      "start": "2026-05",
+      "org": "Tadarida E-Racing — LAMAU/UFU (Fórmula SAE)",
+      "role": "Membro de Engenharia — Chassi, Carroceria e Aerodinâmica",
+      "countsAsTeam": true,
+      "points": [
+        "Modelagem do chassi tubular do carro elétrico em SolidWorks e análise estrutural em ANSYS, dentro do regulamento da Fórmula SAE.",
+        "Manufatura do chassi em aço SAE 1020: corte, gabaritos, montagem, soldagem e acabamento.",
+        "Aerodinâmica da carroceria em ANSYS Fluent, com otimização geométrica orientada à redução de arrasto.",
+        "Carroceria e bico em fibra de carbono: laminação, resina, cura, lixamento e polimento. Competidor na Fórmula SAE Brasil (Tatuí, 2026)."
+      ],
+      "photos": [
+        { "img": "lamau-competicao", "alt": "Equipe LAMAU reunida na Fórmula SAE Brasil 2026, segurando a bandeira do laboratório e o bico do carro E15.", "caption": "Equipe LAMAU na Fórmula SAE Brasil 2026." },
+        { "img": "lamau-pedro", "alt": "Pedro sorrindo e segurando o bico do carro E15, com adesivos de patrocinadores, em área externa.", "caption": "O bico do E15 — fabricado em fibra de carbono pela equipe." },
+        { "img": "lamau-carroceria", "alt": "Integrantes da equipe discutindo ao redor da estrutura tubular do chassi, com um painel de madeira apoiado sobre ela.", "caption": "Ajustes sobre a estrutura tubular do chassi." },
+        { "img": "lamau-equipe", "alt": "Equipe Tadarida E-Racing reunida à noite em volta do carro E15.", "caption": "Tadarida E-Racing com o E15." }
+      ]
+    },
+    {
+      "id": "exp-mflab",
+      "period": "03/2026 – atual",
+      "start": "2026-03",
+      "org": "MFLab — Laboratório de Mecânica dos Fluidos, UFU",
+      "role": "Pesquisador Jr. — Fluidodinâmica Computacional",
+      "countsAsTeam": true,
+      "points": [
+        "CFD com abordagens RANS, URANS, LES e DNS para fenômenos de transporte e turbulência.",
+        "Algoritmos em C para escoamentos incompressíveis e turbulentos.",
+        "Escoamentos instáveis — jatos e esteiras de vórtices — e análise dos regimes de transição.",
+        "Orientação: prof. Aristeu da Silveira Neto."
+      ],
+      "photos": []
+    },
+    {
+      "id": "exp-monitorias",
+      "period": "06/2024 – 08/2026",
+      "start": "2024-06",
+      "org": "Universidade Federal de Uberlândia",
+      "role": "Monitor de disciplinas",
+      "points": [
+        "Fenômenos de Transporte I / Mecânica dos Fluidos — 05/2026 a 08/2026.",
+        "Cinética Química — 11/2025 a 03/2026.",
+        "Física Geral II — 06/2024 a 11/2024."
+      ],
+      "photos": [
+        { "img": "monitoria-mecflu", "alt": "Quadro-negro com a dedução da tensão de cisalhamento e da potência em um cilindro girando dentro de um fluido, com variáveis μ, Ω, R e L.", "caption": "Quadro de uma aula de monitoria de Mecânica dos Fluidos." },
+        { "img": "monitoria-cinetica", "alt": "Quadro-negro com a resolução de um problema de cinética química: integral do tempo de reação até conversão X = 0,90 e expressões para o volume.", "caption": "Quadro de uma aula de monitoria de Cinética Química." }
+      ]
+    },
+    {
+      "id": "exp-eventos",
+      "period": "2024 – 2026",
+      "start": "2024-07",
+      "org": "Congressos e divulgação científica",
+      "role": "Autor, apresentador e divulgador",
+      "points": [
+        "Autor e apresentador no COBEQ-IC — Seropédica (2024) e Campinas (2026).",
+        "Colaborador do Comunica Ciência (2024 e 2025): fluidos de perfuração e, depois, mecânica dos fluidos para o público geral."
+      ],
+      "photos": [
+        { "img": "cobeqic-apresentacao", "alt": "Pedro apresentando no XVI COBEQ-IC o slide de metodologia com os balanços de massa e energia de evaporadores de múltiplo efeito.", "caption": "Apresentação no XVI COBEQ-IC (Unicamp, 2026)." },
+        { "img": "cobeqic-ufu", "alt": "Estudantes da UFU em frente ao painel do XVI COBEQ-IC, realizado de 27 a 30 de julho de 2026.", "caption": "Delegação da UFU no XVI COBEQ-IC." },
+        { "img": "comunica-ciencia-2025", "alt": "Pedro explicando mecânica dos fluidos a um visitante, ao lado de um ventilador com fitas e de um banner sobre a previsão do tempo e o chute curvo de Roberto Carlos.", "caption": "Comunica Ciência 2025 — mecânica dos fluidos para o público." },
+        { "img": "comunica-ciencia-2024", "alt": "Pedro, de jaleco da UFU, conversando com uma visitante em um estande de divulgação científica com notebook e frascos de amostra sobre a mesa.", "caption": "Comunica Ciência 2024 — fluidos de perfuração." }
+      ]
+    },
+    {
+      "id": "exp-ime",
+      "period": "01/2025 – 01/2026",
+      "start": "2025-01",
+      "org": "IME — Instituto de Matemática e Estatística, UFU",
+      "role": "Pesquisador Jr. — Métodos Numéricos e Transferência de Calor",
+      "countsAsTeam": true,
+      "points": [
+        "Métodos computacionais em C para transferência de calor, incluindo avaliação térmica de aletas de diferentes materiais.",
+        "Software próprio para escoamentos incompressíveis, do modelo matemático ao pós-processamento.",
+        "Avaliação de estabilidade, convergência e desempenho dos algoritmos. Coordenação: Rafael Alves Figueiredo."
+      ],
+      "photos": []
+    },
+    {
+      "id": "exp-pet",
+      "period": "09/2023 – 02/2026",
+      "start": "2023-09",
+      "org": "PET Engenharia Química — UFU",
+      "role": "Membro de Marketing e Projetos",
+      "countsAsTeam": true,
+      "points": [
+        "Minicursos de Matemática, Cálculo, LaTeX e Programação para a graduação.",
+        "Organização da 26ª Jornada em Engenharia Química: planejamento, logística e execução.",
+        "Materiais gráficos em Adobe Illustrator e gestão das atividades da equipe via Microsoft Teams; projeto UFU na Escola."
+      ],
+      "photos": [
+        { "img": "pet-minicurso", "alt": "Sala de aula cheia de estudantes, com Pedro à frente, ao lado da projeção de um exercício, durante um minicurso.", "caption": "Minicurso de Matemática pelo PET-EQ." },
+        { "img": "pet-jorneq", "alt": "Membros do PET-EQ, entre eles Pedro, ao lado do banner da XXVI Jornada em Engenharia Química.", "caption": "Organização da XXVI Jornada em Engenharia Química." }
+      ]
+    },
+    {
+      "id": "exp-labcaf",
+      "period": "11/2023 – 11/2024",
+      "start": "2023-11",
+      "org": "LabCAF — Laboratório de Fluidos Carlos H. Ataíde, UFU · parceria Petrobras",
+      "role": "Pesquisador Jr. — Fluidos de Perfuração",
+      "countsAsTeam": true,
+      "points": [
+        "Degradação térmica de fluidos de perfuração de poços de petróleo, em projeto com a Petrobras.",
+        "Estabilidade de emulsões por microscopia óptica.",
+        "Código próprio em Python (OpenCV) que automatizou a contagem de gotas e a distribuição granulométrica, substituindo a contagem manual.",
+        "Filtração e reologia de fluidos olefínicos, à base de água e com esferas de vidro."
+      ],
+      "photos": [
+        { "img": "gotas-deteccao-opencv", "alt": "Imagem de microscopia de uma emulsão com centenas de gotas contornadas em vermelho pelo código de detecção.", "caption": "Detecção automática de gotas com OpenCV." }
+      ]
+    }
+  ],
+  "also": {
+    "title": "Também na corrente",
+    "points": [
+      "Organizador da Jornada em Engenharia Química (2025 e 2026).",
+      "Colaborador do projeto UFU na Escola (2023–2024).",
+      "Visita técnica à Bioaroeira — contato direto com uma planta em operação.",
+      "Voluntariado (2023–2026)."
+    ],
+    "photos": [
+      { "img": "visita-bioaroeira", "alt": "Selfie de Pedro e um colega de capacete e óculos de proteção durante visita técnica à Bioaroeira, com tanques e tubulações ao fundo.", "caption": "Visita técnica à Bioaroeira." }
+    ]
+  }
+}
