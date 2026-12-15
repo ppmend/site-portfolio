@@ -1,0 +1,78 @@
+{
+  "name": "Pedro Paulo Nogueira Mendonça",
+  "shortName": "Pedro Paulo N. Mendonça",
+  "initials": "PPNM",
+  "course": "Chemical Engineering",
+  "university": "Federal University of Uberlândia (UFU)",
+  "universityShort": "UFU",
+  "period": "9th semester",
+  "start": "2023-01",
+  "graduation": "December 2027 (expected)",
+  "city": "Uberlândia, Minas Gerais, Brazil",
+  "status": [
+    "Chassis, bodywork and aerodynamics team member at LAMAU / Tadarida E-Racing (Formula SAE)",
+    "Junior CFD researcher at MFLab-UFU",
+    "Undergraduate teaching assistantships from 2024 to 2026"
+  ],
+  "objective": "I’m seeking a process engineering internship that can lead to a junior chemical engineering role in industry or consulting.",
+  "purpose": "I drew this plant to tell the story of my work in process engineering. Click on the equipment or scroll to explore my projects, from the lab bench to the simulator.",
+  "contacts": {
+    "email": "ppjmendonca@ufu.br",
+    "linkedin": "https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/",
+    "linkedinPublications": "https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/details/publications/",
+    "instagram": "https://www.instagram.com/pedropaulo.nm/",
+    "instagramHandle": "@pedropaulo.nm",
+    "github": "https://github.com/ppmend",
+    "lattes": "http://lattes.cnpq.br/7669064116704418",
+    "orcid": "https://orcid.org/0009-0004-4195-8298"
+  },
+  "cv": "assets/docs/pedro-paulo-cv-en.pdf",
+  "about": [
+    "On a visit to Bioenergética Aroeira in Tupaciguara, I recognized the equipment I’d been sizing in class. That’s what draws me most to chemical engineering, which I’ve been studying at UFU since 2023. I like understanding how a design decision changes the way a plant runs.",
+    "I’m curious about process modeling and simulation. I write my own simulators in C for incompressible flow and heat transfer, and I use Python and MATLAB to automate calculations and image analysis. On the Formula SAE team, I trade my keyboard for a welding torch. I model the tubular chassis in SolidWorks, analyze it in ANSYS and help build it from SAE 1020 steel. I also help lay up the carbon fiber bodywork."
+  ],
+  "nameplate": [
+    [
+      "Degree",
+      "Chemical Engineering · UFU"
+    ],
+    [
+      "Semester",
+      "9th"
+    ],
+    [
+      "Graduation",
+      "December 2027 (expected)"
+    ],
+    [
+      "Team",
+      "LAMAU · Chassis, bodywork and aerodynamics"
+    ],
+    [
+      "Research",
+      "MFLab-UFU (CFD)"
+    ],
+    [
+      "Languages",
+      "Native Portuguese · Advanced English · Basic Spanish"
+    ],
+    [
+      "Goal",
+      "Process engineering internship"
+    ]
+  ],
+  "eventsOrganized": [
+    "Chemical Engineering Symposium — 2025",
+    "Chemical Engineering Symposium — 2026"
+  ],
+  "awards": [
+    "Silver medal — Brazilian Astronomy and Astronautics Olympiad, 2022",
+    "Honorable mention — National Science Olympiad (MCTI), 2022",
+    "Honorable mention — 29th ENAPET (poster presentation)"
+  ],
+  "balance": {
+    "in": "curiosity",
+    "out": "solvers, papers and a chassis",
+    "acc": "knowledge (positive and growing)"
+  }
+}

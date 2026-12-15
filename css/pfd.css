@@ -40,7 +40,6 @@ svg.pfd--focus { overflow: hidden; }
 .lbl-tagbox { fill: var(--ink); }
 .lbl-tag { font: 600 9.5px var(--f-mono); fill: #fff; letter-spacing: .03em; }
 .lbl-en { font: 600 12.5px var(--f-mono); fill: var(--ink); letter-spacing: .07em; }
-.lbl-pt { font: italic 400 11px var(--f-sans); fill: var(--muted); }
 .util-lbl { font: 500 10.5px var(--f-mono); fill: #2D6AA8; letter-spacing: .06em; }
 .util-lbl.steam { fill: #8A4A43; }
 .redline text { font: 600 21px var(--f-hand); fill: var(--hot); }
@@ -79,7 +78,7 @@ svg.pfd--focus { overflow: hidden; }
 .pfd.is-paused *, .pfd.is-paused { animation-play-state: paused !important; }
 @keyframes pfd-flow { to { stroke-dashoffset: -18; } }
 @keyframes pfd-util { to { stroke-dashoffset: -24; } }
-@keyframes pfd-spin { to { transform: rotate(360deg); } }
+@keyframes pfd-spin { to { transform: rotate(-360deg); } }
 
 .pfd--hero .fx, .pfd--hero .zone-num { display: none; }
 

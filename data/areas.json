@@ -1,6 +1,6 @@
 {
   "flash": {
-    "intro": "No vaso flash, a carga se separa em duas fases que vão se reencontrar mais à frente. Comigo é igual: metade do meu trabalho acontece no computador, a outra metade com as mãos, uma alimenta a outra.",
+    "intro": "No vaso flash, a carga se separa em duas fases que vão se reencontrar mais à frente. Metade do meu trabalho acontece no computador, a outra metade é mão na massa.",
     "vapor": {
       "title": "Fase vapor — o lado computacional",
       "items": [
@@ -8,17 +8,17 @@
         "CFD (RANS, URANS, LES, DNS)",
         "automação em Python",
         "balanços de massa e energia",
-        "simulação de processos (COCO, ChemSep)"
+        "simulação de processos (COCO/ChemSep, MATLAB/Simulink)"
       ]
     },
     "liquid": {
-      "title": "Fase líquida — bancada e oficina",
+      "title": "Fase líquida — laboratório, bancada e oficina",
       "items": [
         "reologia e filtração de fluidos de perfuração",
         "estabilidade de emulsões: estabilidade elétrica, microscopia e distribuição granulométrica de gotas",
         "chassi em aço SAE 1020: corte, gabaritos, solda",
         "carroceria em fibra de carbono",
-        "docência: monitorias, aulas particulares e minicursos"
+        "Monitorias, aulas particulares e minicursos"
       ]
     }
   },
@@ -27,7 +27,6 @@
       "id": "processos",
       "zone": 1,
       "title": "Modelagem, simulação e automação de processos",
-      "text": "Balanços de massa e energia transformados em código: automatizo rotinas de cálculo e escrevi um algoritmo genérico para dimensionar evaporadores de múltiplo efeito. Uso simuladores de processo e trato os dados até virarem decisão.",
       "tools": [
         "Python",
         "NumPy",
@@ -68,7 +67,6 @@
       "id": "cfd",
       "zone": 2,
       "title": "Fluidodinâmica Computacional (CFD)",
-      "text": "Duas iniciações científicas (IME-UFU e MFLab-UFU) e o TCC nessa área. Implemento em C os métodos MAC/SMAC com projeção, aplico modelos de turbulência e acompanho estabilidade e convergência numérica. Uso ANSYS Fluent também na aerodinâmica da carroceria da Fórmula SAE.",
       "tools": [
         "C",
         "RANS",
@@ -77,7 +75,7 @@
         "DNS",
         "SMAC / MAC",
         "ANSYS Fluent",
-        "Paraview",
+        "ParaView",
         "Convecção natural e forçada"
       ],
       "evidence": [
@@ -90,13 +88,23 @@
           "href": "#proj-tcc"
         }
       ],
-      "photos": []
+      "photos": [
+        {
+          "video": "cubo", "width": 660, "height": 880,
+          "alt": "Simulação da convecção natural em um domínio cúbico.",
+          "caption": "Convecção natural em um cubo."
+        },
+        {
+          "video": "cavidade", "width": 888, "height": 702,
+          "alt": "Evolução da convecção natural em uma cavidade com paredes a diferentes temperaturas.",
+          "caption": "Convecção natural em uma cavidade diferencialmente aquecida."
+        }
+      ]
     },
     {
       "id": "fluidos",
       "zone": 3,
       "title": "Mecânica dos Fluidos e Reologia",
-      "text": "Iniciação científica em parceria com a Petrobras no LabCAF-UFU: degradação térmica, estabilidade de emulsões, filtração e reologia de fluidos de perfuração. Do outro lado do quadro, fui monitor de Fenômenos de Transporte I / Mecânica dos Fluidos, de Cinética Química e de Física Geral II.",
       "tools": [
         "Reometria",
         "Filtração",
@@ -115,7 +123,18 @@
           "href": "#exp-monitorias"
         }
       ],
-      "photos": []
+      "photos": [
+        {
+          "img": "filtrado",
+          "alt": "Proveta com o líquido âmbar coletado na filtração de uma amostra de fluido de perfuração.",
+          "caption": "Filtrado de fluido de perfuração."
+        },
+        {
+          "img": "microscopia",
+          "alt": "Campo circular do microscópio com gotas de diferentes diâmetros em uma amostra de fluido de perfuração.",
+          "caption": "Microscopia de fluido de perfuração."
+        }
+      ]
     }
   ]
 }

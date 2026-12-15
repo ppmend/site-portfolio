@@ -69,16 +69,16 @@ const termLbl = (x, y, txt, anchor = 'middle') =>
   `<text class="lbl-en lbl-term" x="${x}" y="${y}" text-anchor="${anchor}">${txt}</text>`;
 
 export const EQUIPMENT = [
-  { id: 'FEED', sec: 0, pt: 'Alimentação (FEED)', hit: [38, 396, 34, 48],
+  { id: 'FEED', sec: 0, name: 'Feed', hit: [38, 396, 34, 48],
     svg: () => terminal(55, 430, 'left'), lbl: () => termLbl(55, 408, 'FEED') },
-  { id: 'E-101', sec: 1, pt: 'Trocador de calor de alimentação', hit: [130, 340, 180, 135],
+  { id: 'E-101', sec: 1, name: 'Feed heater', hit: [130, 340, 180, 135],
     svg: () => shellTube(135, 390, 170, 80),
-    lbl: () => label({ x: 185, y: 352, tag: 'E-101', en: 'HEATER', pt: 'trocador de alimentação' }) },
-  { id: 'V-101', sec: 2, pt: 'Vaso flash', hit: [370, 300, 95, 260],
+    lbl: () => label({ x: 185, y: 352, tag: 'E-101', en: 'HEATER' }) },
+  { id: 'V-101', sec: 2, name: 'Flash drum', hit: [370, 300, 95, 260],
     svg: () => vesselV(375, 305, 85, 250, 30, { seams: true }) +
       `<path class="eq-d" d="M379,410 H400 L417,433"/>`,
-    lbl: () => label({ x: 468, y: 398, tag: 'V-101', en: 'FLASH', pt: 'vaso flash' }) },
-  { id: 'T-101', sec: 2, pt: 'Absorvedor recheado', hit: [532, 76, 96, 275],
+    lbl: () => label({ x: 468, y: 398, tag: 'V-101', en: 'FLASH' }) },
+  { id: 'T-101', sec: 2, name: 'Packed absorber', hit: [532, 76, 96, 275],
     svg: () => vesselV(537.5, 82, 85, 263, 28) +
       [132, 172, 212].map((y, i) =>
         `<rect class="zone" data-zone="${i + 1}" x="539" y="${y}" width="82" height="40"/>
@@ -89,40 +89,40 @@ export const EQUIPMENT = [
        <line class="eq-d" x1="537.5" y1="252" x2="622.5" y2="252"/>
        <path class="eq-d" d="M552,124 H608 M558,124 v4 M572,124 v4 M588,124 v4 M602,124 v4"/>
        <g class="zone-num">${[152, 192, 232].map((y, i) => `<text x="630" y="${y + 4}">${i + 1}</text>`).join('')}</g>`,
-    lbl: () => label({ x: 528, y: 160, anchor: 'end', tag: 'T-101', en: 'ABSORBER', pt: 'absorvedor recheado' }) },
-  { id: 'HCl', sec: 2, pt: 'Gás de topo — HCl', hit: [686, 42, 30, 60],
+    lbl: () => label({ x: 528, y: 160, anchor: 'end', tag: 'T-101', en: 'ABSORBER' }) },
+  { id: 'HCl', sec: 2, name: 'Overhead gas', hit: [686, 42, 30, 60],
     svg: () => terminal(700, 56, 'right'), lbl: () => termLbl(700, 88, 'HCl') },
-  { id: 'M-101', sec: 3, pt: 'Misturador', hit: [540, 420, 80, 90],
+  { id: 'M-101', sec: 3, name: 'Mixer', hit: [540, 420, 80, 90],
     svg: () => mixer(545, 425, 70, 80),
-    lbl: () => label({ x: 572, y: 525, anchor: 'end', tag: 'M-101', en: 'MIXER', pt: 'misturador' }) },
-  { id: 'V-102', sec: 3, pt: 'Tratador (treater)', hit: [717, 380, 143, 120],
+    lbl: () => label({ x: 572, y: 525, anchor: 'end', tag: 'M-101', en: 'MIXER' }) },
+  { id: 'V-102', sec: 3, name: 'Treater', hit: [717, 380, 143, 120],
     svg: () => vesselH(722, 437, 133, 56),
-    lbl: () => label({ x: 788, y: 518, anchor: 'middle', tag: 'V-102', en: 'TREATER', pt: 'tratador' }) +
+    lbl: () => label({ x: 788, y: 518, anchor: 'middle', tag: 'V-102', en: 'TREATER' }) +
       termLbl(765, 392, 'HCl') },
-  { id: 'T-102', sec: 4, pt: 'Coluna de destilação', hit: [927, 270, 118, 405],
+  { id: 'T-102', sec: 4, name: 'Distillation column', hit: [927, 270, 118, 405],
     svg: () => column(932, 275, 108, 395, 30, TRAYS),
-    lbl: () => label({ x: 1082, y: 556, tag: 'T-102', en: 'DISTILLATION', pt: 'coluna de destilação' }) },
-  { id: 'E-102', sec: 5, pt: 'Condensador', hit: [958, 134, 56, 56],
+    lbl: () => label({ x: 1082, y: 556, tag: 'T-102', en: 'DISTILLATION' }) },
+  { id: 'E-102', sec: 5, name: 'Condenser', hit: [958, 134, 56, 56],
     svg: () => hxCircle(986, 162, 25),
-    lbl: () => label({ x: 955, y: 118, anchor: 'end', tag: 'E-102', en: 'CONDENSER', pt: 'condensador' }) },
-  { id: 'S-101', sec: 5, pt: 'Splitter de refluxo', hit: [1105, 208, 90, 98],
+    lbl: () => label({ x: 955, y: 118, anchor: 'end', tag: 'E-102', en: 'CONDENSER' }) },
+  { id: 'S-101', sec: 5, name: 'Reflux splitter', hit: [1105, 208, 90, 98],
     svg: () => splitter(1150, 215, 300, 40),
-    lbl: () => label({ x: 1170, y: 228, tag: 'S-101', en: 'SPLITTER', pt: 'divisor de refluxo' }) },
-  { id: 'BENZENE', sec: 5, pt: 'Produto de topo — BENZENE', hit: [1230, 286, 32, 52],
+    lbl: () => label({ x: 1170, y: 228, tag: 'S-101', en: 'SPLITTER' }) },
+  { id: 'BENZENE', sec: 5, name: 'Overhead product', hit: [1230, 286, 32, 52],
     svg: () => terminal(1245, 300, 'right'), lbl: () => termLbl(1245, 332, 'BENZENE') },
-  { id: 'E-103', sec: 6, pt: 'Refervedor tipo kettle', hit: [1020, 758, 190, 84],
+  { id: 'E-103', sec: 6, name: 'Kettle reboiler', hit: [1020, 758, 190, 84],
     svg: () => kettle(),
-    lbl: () => label({ x: 1212, y: 806, tag: 'E-103', en: 'REBOILER', pt: 'refervedor' }) },
-  { id: 'E-104', sec: 6, pt: 'Resfriador', hit: [868, 775, 50, 50],
+    lbl: () => label({ x: 1212, y: 806, tag: 'E-103', en: 'REBOILER' }) },
+  { id: 'E-104', sec: 6, name: 'Cooler', hit: [868, 775, 50, 50],
     svg: () => hxCircle(893, 800, 22),
-    lbl: () => label({ x: 922, y: 755, tag: 'E-104', en: 'COOLER', pt: 'resfriador' }) },
-  { id: 'P-101', sec: 6, pt: 'Bomba centrífuga', hit: [745, 775, 60, 60],
+    lbl: () => label({ x: 922, y: 755, tag: 'E-104', en: 'COOLER' }) },
+  { id: 'P-101', sec: 6, name: 'Centrifugal pump', hit: [745, 775, 60, 60],
     svg: () => pump(775, 800, 20),
-    lbl: () => label({ x: 775, y: 848, anchor: 'middle', tag: 'P-101', en: 'PUMP', pt: 'bomba' }) },
-  { id: 'S-102', sec: 6, pt: 'Splitter de reciclo', hit: [655, 715, 100, 70],
+    lbl: () => label({ x: 775, y: 848, anchor: 'middle', tag: 'P-101', en: 'PUMP' }) },
+  { id: 'S-102', sec: 6, name: 'Recycle splitter', hit: [655, 715, 100, 70],
     svg: () => splitter(705, 780, 720, 45),
-    lbl: () => label({ x: 650, y: 742, anchor: 'end', tag: 'S-102', en: 'SPLITTER', pt: 'divisor de reciclo' }) },
-  { id: 'MCB', sec: 6, pt: 'Produto de fundo — MCB', hit: [816, 640, 30, 50],
+    lbl: () => label({ x: 650, y: 742, anchor: 'end', tag: 'S-102', en: 'SPLITTER' }) },
+  { id: 'MCB', sec: 6, name: 'Bottoms product', hit: [816, 640, 30, 50],
     svg: () => terminal(830, 675, 'right'), lbl: () => termLbl(830, 655, 'MCB') }
 ];
 
@@ -204,7 +204,7 @@ export function renderPFD(o = {}) {
       ${e.svg()}${labels ? e.lbl() : ''}</g>`;
     if (!links) return body;
     const [x, y, w, h] = e.hit;
-    const aria = `${e.id === e.pt ? e.id : e.id + ' · ' + e.pt} — ${t('pfd.goto', 'ir para')} ${t(sec.key, sec.name)}`;
+    const aria = `${e.id === e.name ? e.id : e.id + ' · ' + e.name} — ${t('pfd.goto', 'ir para')} ${t(sec.key, sec.name)}`;
     return `<a class="eq-link" href="#${sec.id}" data-eq="${e.id}" data-sec="${e.sec}"
       aria-label="${aria}"${mode === 'mini' ? ' tabindex="-1"' : ''}>
       <rect class="hit" x="${x}" y="${y}" width="${w}" height="${h}"/>${body}</a>`;
@@ -220,14 +220,14 @@ export function renderPFD(o = {}) {
 
   const redline = mode === 'hero' ? `
     <g class="redline" aria-hidden="true">
-      <text x="22" y="318" transform="rotate(-5 22 318)">é aqui que eu entro</text>
+      <text x="22" y="318" transform="rotate(-5 22 318)">${t('pfd.entry', 'é aqui que eu entro')}</text>
       <path d="M52,330 C28,352 22,396 34,426" marker-end="url(#arw-hot)"/>
     </g>` : '';
 
   const role = (links || trays) ? 'group' : 'img';
   const tid = `pfd-t-${uid}`, did = `pfd-d-${uid}`;
-  const title = o.title || 'PFD — Processo de separação do monoclorobenzeno (MCB)';
-  const desc = o.desc || 'Fluxograma de processo: alimentação, trocador de calor, vaso flash, absorvedor recheado, misturador, tratador, coluna de destilação com condensador e refervedor, resfriador, bomba e splitters; utilidades de água de resfriamento e vapor.';
+  const title = o.title || t('pfd.title', 'PFD — Processo de separação do monoclorobenzeno (MCB)');
+  const desc = o.desc || t('pfd.desc', 'Fluxograma de processo: alimentação, trocador de calor, vaso flash, absorvedor recheado, misturador, tratador, coluna de destilação com condensador e refervedor, resfriador, bomba e splitters; utilidades de água de resfriamento e vapor.');
 
   return `<svg class="pfd pfd--${mode}" viewBox="${vb}" role="${role}" aria-labelledby="${tid} ${did}"
       ${mode === 'mini' ? 'aria-hidden="true" focusable="false"' : ''} xmlns="http://www.w3.org/2000/svg">
@@ -269,7 +269,7 @@ export function initHero() {
   const show = (a) => {
     const e = EQUIPMENT.find((q) => q.id === a.dataset.eq);
     const sec = SECTIONS[e.sec];
-    tip.innerHTML = `<b>${e.id}</b><span>${e.pt}</span><em>${t('pfd.goto', 'ir para')} ${t(sec.key, sec.name)} →</em>`;
+    tip.innerHTML = `<b>${e.id}</b><span>${e.name}</span><em>${t('pfd.goto', 'ir para')} ${t(sec.key, sec.name)} →</em>`;
     const r = a.getBoundingClientRect(), fr = fig.getBoundingClientRect();
     tip.style.left = `${Math.min(fr.width - 230, Math.max(8, r.left - fr.left + r.width / 2 - 110))}px`;
     tip.style.top = `${r.top - fr.top - 12}px`;

@@ -3,4 +3,4 @@ Allow: /
 Disallow: /styleboard.html
 Disallow: /scripts/
 
-Sitemap: https://ppmend.github.io/sitemap.xml
+Sitemap: https://ppmend.github.io/site-portfolio/sitemap.xml

@@ -60,15 +60,21 @@ function pic(name, alt, { sizes = '(min-width: 1100px) 33vw, 92vw', eager = fals
     style="background-color:${m.color || '#e9e6dc'}"></picture>`;
 }
 
-/** foto ampliável (lightbox) com legenda técnica numerada */
+/** Figuras numeradas na ordem de leitura, incluindo simulações em loop. */
 function photo(p, group, { sizes } = {}) {
-  figN += 1;
-  const cap = `Fig. ${figN} — ${L(p.caption)}`;
+  const cap = `Fig. ${++figN} — ${L(p.caption)}`;
+  const alt = L(p.alt);
+  const clip = p.video && getLang() === 'en' && p.video !== 'aletas' ? `${p.video}-en` : p.video;
+  const full = p.video ? `assets/video/${clip}.mp4` : `assets/img/${p.img}.jpg`;
+  const labels = p.labels ? `<span class="chart-labels" aria-hidden="true" style="background-image:url(assets/svg/${p.labels}.svg)"></span>` : '';
+  const content = p.video
+    ? `<video muted loop playsinline preload="none" width="${p.width}" height="${p.height}" poster="assets/video/${clip}.jpg" aria-label="${esc(alt)}"></video>`
+    : pic(p.img, alt, { sizes });
   return `<figure class="ph">
-    <button type="button" class="ph-btn" data-lb="${group}" data-full="assets/img/${p.img}.jpg" data-cap="${esc(cap)}" aria-haspopup="dialog">
-      ${pic(p.img, L(p.alt), { sizes })}<span class="ph-zoom" aria-hidden="true">⤢</span>
+    <button type="button" class="ph-btn" data-lb="${group}" data-full="${full}" data-cap="${esc(cap)}" aria-haspopup="dialog" aria-label="${esc(alt)}">
+        ${content}${labels}<span class="ph-zoom" aria-hidden="true">⤢</span>
     </button>
-    <figcaption>${esc(cap)}</figcaption></figure>`;
+    <figcaption>${p.video ? `<button type="button" class="motion-btn" aria-label="${t('ui.play', 'Reproduzir animação')}"><span aria-hidden="true">▶</span></button>` : ''}${esc(cap)}</figcaption></figure>`;
 }
 
 /* ---------- câmeras (recortes do PFD mestre) ---------- */
@@ -92,7 +98,7 @@ function renderCams(D) {
       if (inv) trayLinks.push({ tray: inv.tray, href: inv.href, id: 'invite', short: inv.short, label: L(inv.title) });
     }
     el.innerHTML = `<div class="cam-frame"><span class="cam-rec" aria-hidden="true">CAM ${String(c.sec).padStart(2, '0')} · ${c.focus.join(' / ')}</span>
-      ${renderPFD({ mode: 'focus', uid: `cam-${el.dataset.cam}`, viewBox: c.vb, focus: c.focus, focusSec: c.sec, trayLinks, title: c.title, desc: 'Recorte do fluxograma de processo mestre.' })}</div>`;
+      ${renderPFD({ mode: 'focus', uid: `cam-${el.dataset.cam}`, viewBox: c.vb, focus: c.focus, focusSec: c.sec, trayLinks, title: t(`cam.${el.dataset.cam}`, c.title), desc: t('cam.desc', 'Recorte do fluxograma de processo mestre.') })}</div>`;
   });
 }
 
@@ -101,12 +107,8 @@ function renderCounters(D) {
   const el = document.querySelector('#counters');
   if (!el) return;
   const starts = (D.timeline?.items || []).map((i) => i.start).filter(Boolean).sort();
-  let years = 0;
-  if (starts[0]) {
-    const [y, m] = starts[0].split('-').map(Number);
-    const now = new Date();
-    years = Math.floor(((now.getFullYear() - y) * 12 + (now.getMonth() + 1 - m)) / 12);
-  }
+  // Conta os anos civis de atuação, incluindo o primeiro e o atual.
+  const years = starts.length ? new Date().getFullYear() - Number(starts[0].slice(0, 4)) + 1 : 0;
   const rows = [
     ['FI-01', t('cnt.projects', 'projetos'), D.projects?.items.length],
     ['FI-02', t('cnt.pubs', 'publicações'), D.publications?.items.length],
@@ -120,11 +122,12 @@ function renderCounters(D) {
 
 /* ---------- seções ---------- */
 function renderSobre(P) {
+  document.querySelectorAll('a[download]').forEach((link) => { link.href = P.cv; });
   document.querySelector('#about-text').innerHTML = (P.about || []).map((p) => `<p>${esc(L(p))}</p>`).join('');
   document.querySelector('#nameplate').innerHTML = (P.nameplate || []).map(([k, v]) =>
     `<div><dt>${esc(L(k))}</dt><dd>${esc(L(v))}</dd></div>`).join('');
   document.querySelector('#portrait').innerHTML = `<button type="button" class="ph-btn" data-lb="perfil" data-full="assets/img/perfil.jpg" data-cap="${esc(P.shortName)}" aria-haspopup="dialog">
-    ${pic('perfil', 'Retrato de Pedro Paulo: jovem de cabelo cacheado e óculos, de camisa social branca, ao ar livre ao lado de uma placa da UFU.', { sizes: '(min-width: 1100px) 300px, 60vw' })}</button>`;
+    ${pic('perfil', t('sobre.portrait', 'Pedro Paulo de camisa branca e óculos, ao lado do pôster que apresentou na SEMAT.'), { sizes: '(min-width: 800px) 430px, 80vw' })}</button>`;
 }
 
 function renderAtuacao(A) {
@@ -141,7 +144,7 @@ function renderAtuacao(A) {
     <article class="area" id="area-${a.id}" data-zone="${a.zone}">
       <p class="area-zone"><span class="zone-chip">${t('ui.zone', 'Zona')} ${a.zone}</span> T-101 · ${t('ui.packing', 'leito recheado')}</p>
       <h3>${esc(L(a.title))}</h3>
-      <p>${esc(L(a.text))}</p>
+      ${a.text ? `<p>${esc(L(a.text))}</p>` : ''}
       <ul class="instr" aria-label="${t('ui.tools', 'Ferramentas')}">${a.tools.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul>
       ${a.evidence?.length ? `<p class="evidence"><span>${t('ui.evidence', 'Evidência')}:</span> ${a.evidence.map((e) => `<a href="${e.href}">${esc(L(e.label))}</a>`).join(' · ')}</p>` : ''}
       ${a.photos?.length ? `<div class="sheet sheet--2">${a.photos.map((p) => photo(p, `area-${a.id}`, { sizes: '(min-width: 1100px) 22vw, 46vw' })).join('')}</div>` : ''}
@@ -155,7 +158,7 @@ function renderTimeline(T) {
     const nPh = it.photos?.length || 0;
     return `<li class="tl-item" id="${it.id}">
       <button type="button" class="valve-btn" aria-expanded="true" aria-controls="${pid}"
-        title="FV-${101 + i} · abre/fecha" aria-label="FV-${101 + i} · ${t('ui.valve', 'abre/fecha detalhes de')} ${esc(L(it.org))}">
+        title="FV-${101 + i} · ${t('ui.toggle', 'abre/fecha')}" aria-label="FV-${101 + i} · ${t('ui.valve', 'abre/fecha detalhes de')} ${esc(L(it.org))}">
         <svg viewBox="-12 -10 24 20" aria-hidden="true">${S.valve(0, 0, 9)}</svg>
       </button>
       <p class="tl-period"><span class="tl-fv">FV-${101 + i}</span>${esc(L(it.period))}</p>
@@ -192,7 +195,7 @@ function renderProjects(Pj) {
         <div><dt>${t('ui.tools', 'Ferramentas')}</dt><dd><ul class="instr">${p.tools.map((x) => `<li>${esc(L(x))}</li>`).join('')}</ul></dd></div>
         <div><dt>${t('ui.result', 'Resultado')}</dt><dd>${esc(L(p.result))}</dd></div>
       </dl>
-      ${p.images?.length ? `<div class="sheet sheet--${Math.min(p.images.length, 3)} sheet--diagram">${p.images.map((im) => photo(im, p.id, { sizes: '(min-width: 1100px) 26vw, 92vw' })).join('')}</div>` : ''}
+      ${p.images?.length ? `<div class="sheet sheet--${Math.min(p.images.length, 3)}">${p.images.map((im) => photo(im, p.id, { sizes: '(min-width: 900px) 48vw, 92vw' })).join('')}</div>` : ''}
     </article>`).join('');
 }
 
@@ -201,9 +204,9 @@ function renderPubs(Pb, P) {
   const n = Pb.lightCount || 3;
   const item = (p) => `<li class="pub" value="${p.rank}">
       <span class="pub-n" aria-hidden="true">${String(p.rank).padStart(2, '0')}</span>
-      <span class="pub-t">${esc(L(p.title))}</span>
-      <span class="pub-m">${p.authors && p.authors !== 'coautoria' ? `${esc(p.authors)} · ` : ''}<i>${esc(L(p.venue))}</i>${p.place ? `, ${esc(p.place)}` : ''}${p.year ? ` · ${p.year}` : ''}</span>
-      <span class="pub-chips"><span class="chip ${p.role.startsWith('1') ? 'chip--first' : ''}">${esc(L(p.role))}</span>${p.note ? `<span class="chip chip--award">${esc(L(p.note))}</span>` : ''}<span class="chip chip--tag">${esc(L(p.tag))}</span></span>
+      <a class="pub-t" href="${esc(p.href)}" target="_blank" rel="noopener noreferrer">${esc(L(p.title))} <span aria-hidden="true">↗</span><span class="sr-only"> ${t('ui.newTab', '(abre em outra guia)')}</span></a>
+      <span class="pub-m">${p.authors ? `${esc(p.authors)} · ` : ''}<i>${esc(L(p.venue))}</i>${p.place ? `, ${esc(p.place)}` : ''}${p.year ? ` · ${p.year}` : ''}</span>
+      <span class="pub-chips"><span class="chip ${L(p.role) === t('ui.firstAuthor', '1º autor') ? 'chip--first' : ''}">${esc(L(p.role))}</span>${p.note ? `<span class="chip chip--award">${esc(L(p.note))}</span>` : ''}<span class="chip chip--tag">${esc(L(p.tag))}</span></span>
     </li>`;
   const light = Pb.items.slice(0, n), heavy = Pb.items.slice(n);
   const c = P?.contacts || {};
@@ -220,7 +223,7 @@ function renderPubs(Pb, P) {
 
 function renderContact() {
   document.querySelector('#contact-photo').innerHTML = `<button type="button" class="ph-btn" data-lb="contato" data-full="assets/img/contato-formula-sae.jpg" data-cap="${esc(document.querySelector('#contact-photo-cap').textContent)}" aria-haspopup="dialog">
-    ${pic('contato-formula-sae', 'Pedro, com a camisa da equipe, em frente ao painel da Fórmula SAE Brasil com fotos de carros de competição e patrocinadores.', { sizes: '(min-width: 1100px) 40vw, 92vw' })}</button>`;
+    ${pic('contato-formula-sae', t('contato.photo', 'Pedro com a camiseta da equipe em frente ao painel da Fórmula SAE Brasil 2026.'), { sizes: '(min-width: 980px) 44vw, 92vw' })}</button>`;
 }
 
 /* ---------- rodapé: legenda, correntes, balanço ---------- */
@@ -245,11 +248,11 @@ const LINES = [
 ];
 
 function legendHTML() {
-  const sy = LEGEND.map(([, tag, name, vb, svg]) => `<li><svg viewBox="${vb}" aria-hidden="true" class="lg-svg">${svg}</svg>
-    <span><b>${tag}</b>${esc(name)}</span></li>`).join('');
-  const ln = LINES.map(([cls, name]) => `<li><svg viewBox="0 0 60 12" aria-hidden="true" class="lg-ln"><path class="${cls}" d="M2,6 H50" marker-end="url(#${cls === 'ln-proc' ? 'arw' : cls === 'ln-cw' ? 'arw-cw' : 'arw-steam'})"/></svg><span>${name}</span></li>`).join('');
-  const extra = `<li><svg viewBox="0 0 60 24" aria-hidden="true" class="lg-ln"><path class="ln-proc" d="M2,16 H23 A7,7 0 0 1 37,16 H58"/><path class="ln-cw" d="M30,0 V24"/></svg><span>Cruzamento sem conexão (line hop)</span></li>
-    <li><svg viewBox="-12 -12 24 24" aria-hidden="true" class="lg-ln lg-sq">${S.streamFlag(0, 0, 7)}</svg><span>Número de corrente</span></li>`;
+  const sy = LEGEND.map(([key, tag, name, vb, svg]) => `<li><svg viewBox="${vb}" aria-hidden="true" class="lg-svg">${svg}</svg>
+    <span><b>${tag}</b>${esc(t(`legend.${key}`, name))}</span></li>`).join('');
+  const ln = LINES.map(([cls, name]) => `<li><svg viewBox="0 0 60 12" aria-hidden="true" class="lg-ln"><path class="${cls}" d="M2,6 H50" marker-end="url(#${cls === 'ln-proc' ? 'arw' : cls === 'ln-cw' ? 'arw-cw' : 'arw-steam'})"/></svg><span>${t(`legend.${cls}`, name)}</span></li>`).join('');
+  const extra = `<li><svg viewBox="0 0 60 24" aria-hidden="true" class="lg-ln"><path class="ln-proc" d="M2,16 H23 A7,7 0 0 1 37,16 H58"/><path class="ln-cw" d="M30,0 V24"/></svg><span>${t('legend.hop', 'Cruzamento sem conexão (line hop)')}</span></li>
+    <li><svg viewBox="-12 -12 24 24" aria-hidden="true" class="lg-ln lg-sq">${S.streamFlag(0, 0, 7)}</svg><span>${t('legend.flag', 'Número de corrente')}</span></li>`;
   return `<ul class="lg-sym">${sy}</ul><ul class="lg-lines">${ln}${extra}</ul>`;
 }
 

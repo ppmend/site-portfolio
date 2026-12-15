@@ -1,0 +1,140 @@
+{
+  "flash": {
+    "intro": "In the flash drum, the feed separates into two phases that meet again downstream. I split my time between computational work and hands-on projects.",
+    "vapor": {
+      "title": "Vapor phase — computational work",
+      "items": [
+        "Custom simulators in C",
+        "Computational fluid dynamics (RANS, URANS, LES, DNS)",
+        "Automation with Python",
+        "Mass and energy balances",
+        "Process simulation (COCO/ChemSep, MATLAB/Simulink)"
+      ]
+    },
+    "liquid": {
+      "title": "Liquid phase — lab and workshop",
+      "items": [
+        "Drilling fluid rheology and filtration",
+        "Emulsion testing through electrical stability measurements, microscopy and droplet size analysis",
+        "Cutting and welding SAE 1020 steel tubing and building chassis jigs",
+        "Carbon fiber bodywork",
+        "Teaching assistance, private tutoring and short courses"
+      ]
+    }
+  },
+  "areas": [
+    {
+      "id": "processos",
+      "zone": 1,
+      "title": "Process modeling, simulation and automation",
+      "tools": [
+        "Python",
+        "NumPy",
+        "OpenCV",
+        "MATLAB",
+        "Scilab",
+        "C",
+        "C#",
+        "COCO Simulator",
+        "Advanced Excel",
+        "Power BI",
+        "LaTeX"
+      ],
+      "evidence": [
+        {
+          "label": "Tray — multiple-effect evaporators",
+          "href": "#proj-evaporadores"
+        },
+        {
+          "label": "Tray — droplet size distribution using computer vision",
+          "href": "#proj-gotas"
+        }
+      ],
+      "photos": [
+        {
+          "img": "coco-simulador",
+          "alt": "COCO Simulator screen showing a heat exchanger, a flash drum and a column alongside a stream table with pressures, temperatures, flow rates and mole fractions of benzene and toluene.",
+          "caption": "Process flow diagram and stream table in COCO Simulator."
+        },
+        {
+          "img": "visita-bioaroeira",
+          "alt": "Pedro and a colleague in hard hats and safety glasses in front of the tanks, steel structures and piping at the Bioaroeira plant.",
+          "caption": "Site visit to the Bioaroeira plant."
+        }
+      ]
+    },
+    {
+      "id": "cfd",
+      "zone": 2,
+      "title": "Computational fluid dynamics (CFD)",
+      "tools": [
+        "C",
+        "RANS",
+        "URANS",
+        "LES",
+        "DNS",
+        "SMAC / MAC",
+        "ANSYS Fluent",
+        "ParaView",
+        "Natural and forced convection"
+      ],
+      "evidence": [
+        {
+          "label": "Tray — RANS models in my own SMAC solver",
+          "href": "#proj-rans"
+        },
+        {
+          "label": "Tray — fluid flow with heat transfer (undergraduate thesis)",
+          "href": "#proj-tcc"
+        }
+      ],
+      "photos": [
+        {
+          "video": "cubo", "width": 660, "height": 880,
+          "alt": "Simulation of natural convection in a cubic domain.",
+          "caption": "Natural convection in a cube."
+        },
+        {
+          "video": "cavidade", "width": 888, "height": 702,
+          "alt": "Natural convection develops in a cavity whose walls are held at different temperatures.",
+          "caption": "Natural convection in a differentially heated cavity."
+        }
+      ]
+    },
+    {
+      "id": "fluidos",
+      "zone": 3,
+      "title": "Fluid mechanics and rheology",
+      "tools": [
+        "Rheometry",
+        "Filtration",
+        "Optical microscopy",
+        "Particle size distribution",
+        "OriginLab",
+        "Python + OpenCV"
+      ],
+      "evidence": [
+        {
+          "label": "Experience — LabCAF / Petrobras",
+          "href": "#exp-labcaf"
+        },
+        {
+          "label": "Experience — teaching assistantships",
+          "href": "#exp-monitorias"
+        }
+      ],
+      "photos": [
+        {
+          "img": "filtrado",
+          "alt": "A graduated cylinder holds the amber liquid collected after filtering a drilling fluid sample.",
+          "caption": "Drilling fluid filtrate."
+        },
+        {
+          "img": "microscopia",
+          "alt": "Droplets of different sizes in a drilling fluid sample, seen through a microscope.",
+          "caption": "Microscopy of a drilling fluid sample."
+        }
+      ]
+    }
+  ]
+}

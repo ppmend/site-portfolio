@@ -2,6 +2,11 @@
 assets-raw/
 # Documentos de referência (o CV e o Lattes contêm telefone). Remova esta linha se o repositório for privado.
 reference/
+# Mídias e currículos originais. Só as versões otimizadas em assets/ vão para o site.
+atualizacoes/*
+!atualizacoes/*.md
 .claude/
 Thumbs.db
 .DS_Store
+portfolio-publicacao.zip
+.release/

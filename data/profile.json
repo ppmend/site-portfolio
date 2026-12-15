@@ -12,10 +12,10 @@
   "status": [
     "Membro de Engenharia — Chassi e Carroceria, LAMAU / Tadarida E-Racing (Fórmula SAE)",
     "Pesquisador Jr. em CFD no MFLab-UFU",
-    "Monitor de disciplinas da graduação"
+    "Monitorias de graduação entre 2024 e 2026"
   ],
   "objective": "Estágio em processos industriais → efetivação como Engenheiro Químico Jr. em indústria de processos ou consultoria de processos industriais.",
-  "purpose": "Este portfólio é uma planta. Cada etapa é uma parte da minha trajetória. Estou buscando estágio em processos industriais, com o objetivo de me tornar um engenheiro químico júnior em uma consultora ou indústria de processos. Role para acompanhar a corrente.",
+  "purpose": "Desenhei esta planta para contar minha trajetória na engenharia de processos. Clique nos equipamentos ou role a página para conhecer os projetos, da bancada ao simulador.",
   "contacts": {
     "email": "ppjmendonca@ufu.br",
     "linkedin": "https://www.linkedin.com/in/pedro-paulo-nogueira-mendon%C3%A7a-866821219/",
@@ -26,10 +26,10 @@
     "lattes": "http://lattes.cnpq.br/7669064116704418",
     "orcid": "https://orcid.org/0009-0004-4195-8298"
   },
-  "cv": "assets/docs/Pedro-Paulo-CV-09-2026.pdf",
+  "cv": "assets/docs/pedro-paulo-cv-pt.pdf",
   "about": [
-    "Sou estudante de Engenharia Química na UFU. Desde 2023 atuo sem interrupção em pesquisa aplicada e em projetos, o fio condutor de tudo é o mesmo: modelar, simular, construir e ensinar.",
-    "Sou curioso por modelagem e simulação de processos. Escrevo meus próprios simuladores em C para escoamentos incompressíveis e transferência de calor, uso Python para automatizar rotinas de cálculo e análise de imagens e, na equipe de Fórmula SAE, troco o teclado pela solda: modelo o chassi tubular em SolidWorks, analiso em ANSYS e ajudo a fabricá-lo em aço SAE 1020 e a laminar a carroceria em fibra de carbono."
+    "Na visita à Bioenergética Aroeira, em Tupaciguara, reconheci na usina os equipamentos que vinha dimensionando na graduação. É o que mais me atrai na Engenharia Química, que curso na UFU desde 2023. Gosto de entender como uma decisão de projeto muda a operação de uma planta.",
+    "Sou curioso por modelagem e simulação de processos. Escrevo meus próprios simuladores em C para escoamentos incompressíveis e transferência de calor, uso Python e MATLAB para automatizar rotinas de cálculo e análise de imagens e, na equipe de Fórmula SAE, troco o teclado pela solda: modelo o chassi tubular em SolidWorks, analiso em ANSYS e ajudo a fabricá-lo em aço SAE 1020 e a laminar a carroceria em fibra de carbono."
   ],
   "nameplate": [
     [
@@ -46,7 +46,7 @@
     ],
     [
       "Status",
-      "Membro de Engenharia — LAMAU (Chassi e Carroceria)"
+      "LAMAU · Chassi, Carroceria e Aerodinâmica"
     ],
     [
       "Pesquisa",

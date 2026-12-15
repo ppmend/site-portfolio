@@ -162,14 +162,13 @@ export function streamFlag(x, y, num) {
     <text x="${x}" y="${y + 3.4}" text-anchor="middle">${num}</text></g>`;
 }
 
-/** Rótulo de equipamento: tag em caixa + nome do desenho (EN) + nome em português */
-export function label({ x, y, anchor = 'start', tag, en, pt }) {
+/** Rótulo de equipamento com a tag e o nome original do desenho. */
+export function label({ x, y, anchor = 'start', tag, en }) {
   const tagW = tag.length * 6.6 + 8;
   const tx = anchor === 'end' ? x - tagW : anchor === 'middle' ? x - tagW / 2 : x;
   return `<g class="lbl">
     <rect class="lbl-tagbox" x="${n(tx)}" y="${y - 10}" width="${n(tagW)}" height="14"/>
     <text class="lbl-tag" x="${n(tx + tagW / 2)}" y="${y + 0.5}" text-anchor="middle">${tag}</text>
     <text class="lbl-en" x="${x}" y="${y + 17}" text-anchor="${anchor}">${en}</text>
-    ${pt ? `<text class="lbl-pt" x="${x}" y="${y + 30}" text-anchor="${anchor}">${pt}</text>` : ''}
   </g>`;
 }

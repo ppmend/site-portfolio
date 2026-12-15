@@ -1,5 +1,5 @@
 {
-  "intro": "No misturador, correntes de origens diferentes viram uma só. No tratador, o que não serve sai pelo vent e a corrente segue limpa para a coluna. Abaixo, cada experiência é uma válvula da linha — do ciclo mais recente ao mais antigo.",
+  "intro": "No misturador, correntes de origens diferentes viram uma só. No tratador, o que não serve sai pelo vent e a corrente segue limpa para a coluna. Abaixo, cada experiência minha é uma válvula da linha.",
   "items": [
     {
       "id": "exp-lamau",
@@ -9,16 +9,14 @@
       "role": "Membro de Engenharia — Chassi, Carroceria e Aerodinâmica",
       "countsAsTeam": true,
       "points": [
-        "Modelagem do chassi tubular do carro elétrico em SolidWorks e análise estrutural em ANSYS, dentro do regulamento da Fórmula SAE.",
-        "Manufatura do chassi em aço SAE 1020: corte, gabaritos, montagem, soldagem e acabamento.",
-        "Aerodinâmica da carroceria em ANSYS Fluent, com otimização geométrica orientada à redução de arrasto.",
-        "Carroceria e bico em fibra de carbono: laminação, resina, cura, lixamento e polimento. Competidor na Fórmula SAE Brasil (Tatuí, 2026)."
+        "Modelagem e manufatura do chassi tubular em aço SAE 1020: design, simulação, corte, gabaritos, montagem, soldagem e acabamento.",
+        "Competidor na Fórmula SAE Brasil (Tatuí, 2026)."
       ],
       "photos": [
         { "img": "lamau-competicao", "alt": "Equipe LAMAU reunida na Fórmula SAE Brasil 2026, segurando a bandeira do laboratório e o bico do carro E15.", "caption": "Equipe LAMAU na Fórmula SAE Brasil 2026." },
         { "img": "lamau-pedro", "alt": "Pedro sorrindo e segurando o bico do carro E15, com adesivos de patrocinadores, em área externa.", "caption": "O bico do E15 — fabricado em fibra de carbono pela equipe." },
         { "img": "lamau-carroceria", "alt": "Integrantes da equipe discutindo ao redor da estrutura tubular do chassi, com um painel de madeira apoiado sobre ela.", "caption": "Ajustes sobre a estrutura tubular do chassi." },
-        { "img": "lamau-equipe", "alt": "Equipe Tadarida E-Racing reunida à noite em volta do carro E15.", "caption": "Tadarida E-Racing com o E15." }
+        { "img": "carro-cad", "alt": "Modelo em CAD do protótipo de Fórmula SAE com o piloto entre os tubos coloridos do chassi.", "caption": "Protótipo do carro de Fórmula SAE em CAD." }
       ]
     },
     {
@@ -30,11 +28,12 @@
       "countsAsTeam": true,
       "points": [
         "CFD com abordagens RANS, URANS, LES e DNS para fenômenos de transporte e turbulência.",
-        "Algoritmos em C para escoamentos incompressíveis e turbulentos.",
-        "Escoamentos instáveis — jatos e esteiras de vórtices — e análise dos regimes de transição.",
-        "Orientação: prof. Aristeu da Silveira Neto."
+        "Simuladores em C para escoamentos incompressíveis e turbulentos."
       ],
-      "photos": []
+      "photos": [
+        { "video": "mistura", "width": 1280, "height": 396, "alt": "Simulação da evolução de uma camada de mistura entre duas correntes de fluido.", "caption": "Evolução de uma camada de mistura." },
+        { "img": "livro-turbulencia", "alt": "Capa do solucionário de Escoamentos Turbulentos, com uma ilustração de vórtices e o nome de Pedro Paulo Nogueira Mendonça.", "caption": "Solucionário de Escoamentos Turbulentos em desenvolvimento no MFLab." }
+      ]
     },
     {
       "id": "exp-monitorias",
@@ -78,10 +77,12 @@
       "countsAsTeam": true,
       "points": [
         "Métodos computacionais em C para transferência de calor, incluindo avaliação térmica de aletas de diferentes materiais.",
-        "Software próprio para escoamentos incompressíveis, do modelo matemático ao pós-processamento.",
-        "Avaliação de estabilidade, convergência e desempenho dos algoritmos. Coordenação: Rafael Alves Figueiredo."
+        "Avaliação de estabilidade, convergência e desempenho dos algoritmos."
       ],
-      "photos": []
+      "photos": [
+        { "video": "aletas", "width": 1044, "height": 600, "alt": "Simulação numérica da transferência de calor em aletas.", "caption": "Transferência de calor em aletas." },
+        { "img": "semat", "alt": "Pedro ao lado do pôster sobre a equação do calor apresentado na SEMAT.", "caption": "Apresentação de pôster na SEMAT, em 2025." }
+      ]
     },
     {
       "id": "exp-pet",
@@ -93,10 +94,10 @@
       "points": [
         "Minicursos de Matemática, Cálculo, LaTeX e Programação para a graduação.",
         "Organização da 26ª Jornada em Engenharia Química: planejamento, logística e execução.",
-        "Materiais gráficos em Adobe Illustrator e gestão das atividades da equipe via Microsoft Teams; projeto UFU na Escola."
+        "Projeto social UFU na Escola."
       ],
       "photos": [
-        { "img": "pet-minicurso", "alt": "Sala de aula cheia de estudantes, com Pedro à frente, ao lado da projeção de um exercício, durante um minicurso.", "caption": "Minicurso de Matemática pelo PET-EQ." },
+        { "img": "pet-minicurso", "alt": "Sala de aula cheia de estudantes, com Pedro à frente, ao lado da projeção de um exercício, durante um minicurso.", "caption": "Professor do minicurso de Matemática pelo PET-EQ." },
         { "img": "pet-jorneq", "alt": "Membros do PET-EQ, entre eles Pedro, ao lado do banner da XXVI Jornada em Engenharia Química.", "caption": "Organização da XXVI Jornada em Engenharia Química." }
       ]
     },
@@ -109,25 +110,13 @@
       "countsAsTeam": true,
       "points": [
         "Degradação térmica de fluidos de perfuração de poços de petróleo, em projeto com a Petrobras.",
-        "Estabilidade de emulsões por microscopia óptica.",
         "Código próprio em Python (OpenCV) que automatizou a contagem de gotas e a distribuição granulométrica, substituindo a contagem manual.",
         "Filtração e reologia de fluidos olefínicos, à base de água e com esferas de vidro."
       ],
       "photos": [
-        { "img": "gotas-deteccao-opencv", "alt": "Imagem de microscopia de uma emulsão com centenas de gotas contornadas em vermelho pelo código de detecção.", "caption": "Detecção automática de gotas com OpenCV." }
+        { "img": "deteccao-gotas", "alt": "Imagem de microscopia com as gotas da emulsão delimitadas em vermelho pelo algoritmo de detecção.", "caption": "Detecção automática de gotas com OpenCV." },
+        { "img": "cobeqic-2024", "alt": "Pedro aponta para um slide sobre perfuração de poços durante a apresentação no XV COBEQ-IC.", "caption": "Apresentação no XV COBEQ-IC (Seropédica, 2024)." }
       ]
     }
-  ],
-  "also": {
-    "title": "Também na corrente",
-    "points": [
-      "Organizador da Jornada em Engenharia Química (2025 e 2026).",
-      "Colaborador do projeto UFU na Escola (2023–2024).",
-      "Visita técnica à Bioaroeira — contato direto com uma planta em operação.",
-      "Voluntariado (2023–2026)."
-    ],
-    "photos": [
-      { "img": "visita-bioaroeira", "alt": "Selfie de Pedro e um colega de capacete e óculos de proteção durante visita técnica à Bioaroeira, com tanques e tubulações ao fundo.", "caption": "Visita técnica à Bioaroeira." }
-    ]
-  }
+  ]
 }

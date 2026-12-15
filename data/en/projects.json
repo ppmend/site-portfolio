@@ -1,0 +1,84 @@
+{
+  "intro": "Each tray in this column represents an independent project I’ve worked on over the past few years. The next one could be a collaboration with you!",
+  "invite": { "tray": 0, "short": "?", "title": "Your project could be next", "text": "The top tray is open. What process engineering problem would you like to solve?", "href": "#contato" },
+  "items": [
+    {
+      "id": "proj-rans",
+      "tray": 2,
+      "short": "P5",
+      "year": "2026 – present",
+      "title": "RANS turbulence models in my own C-based SMAC solver",
+      "where": "MFLab-UFU",
+      "problem": "Integrate RANS turbulence models into a solver I wrote from scratch to reduce reliance on commercial software.",
+      "approach": "I’m implementing the models in C using the Simplified Marker-and-Cell (SMAC) method and validating them against classic test cases, including lid-driven cavity flow and channel flow.",
+      "tools": ["C", "SMAC", "RANS", "ParaView"],
+      "result": "Work in progress. I plan to release the code in a public repository for teaching and research.",
+      "images": [
+        { "video": "karman", "width": 1280, "height": 460, "alt": "Simulation of a von Kármán vortex street forming in a flow.", "caption": "Von Kármán vortex street." }
+      ]
+    },
+    {
+      "id": "proj-evaporadores",
+      "tray": 4,
+      "short": "P4",
+      "year": "2026",
+      "title": "Sizing and specification of multiple-effect evaporators",
+      "where": "Academic project with C. R. Duarte",
+      "problem": "Size forward-feed evaporators under realistic operating conditions.",
+      "approach": "I developed an iterative algorithm that accounts for the boiling point elevation of the concentrate and the pressure drop. Given the boundary conditions, it calculates temperatures, pressures and inlet and outlet flow rates for each effect, as well as live steam consumption.",
+      "tools": ["Mass and energy balances", "Numerical methods", "Unit operations", "Scientific programming"],
+      "result": "I presented the paper as first author at the 16th COBEQ-IC in Campinas in 2026.",
+      "images": [
+        { "img": "evaporadores-multiplos-efeitos", "alt": "Diagram of N evaporators in series with feed F, heating steam S, and vapor and liquid streams V and L between effects.", "caption": "N effects with vapor (V) and liquid (L) streams." },
+        { "img": "evaporadores-algoritmo", "labels": "evaporadores-algoritmo-en", "alt": "Flowchart of the sizing algorithm, including initialization, the ΔT calculation, equation solving, area estimation and checks for convergence and physical feasibility.", "caption": "Iterative sizing algorithm." }
+      ]
+    },
+    {
+      "id": "proj-chassi",
+      "tray": 6,
+      "short": "P3",
+      "year": "2026",
+      "title": "Tubular chassis for an electric Formula SAE car",
+      "where": "Tadarida E-Racing — LAMAU/UFU (Formula SAE)",
+      "problem": "Design a chassis for the team’s electric race car that complies with Formula SAE rules.",
+      "approach": "We used SolidWorks to refine the frame geometry, reduce weight, integrate steel and aluminum components and adjust the front and rear track widths. We analyzed the structure in ANSYS.",
+      "tools": ["SolidWorks", "ANSYS Mechanical", "MATLAB", "SAE 1020 steel", "Welding", "Jigs"],
+      "result": "The team modeled, analyzed and built the chassis. I worked directly on tube cutting, jig fabrication, welding and finishing.",
+      "images": [
+        { "img": "rigidez", "alt": "Color map of the chassis torsional stiffness analysis, with the maximum and minimum points marked.", "caption": "Chassis torsional stiffness analysis." },
+        { "img": "prototipo-chassi", "alt": "Isometric view of the prototype chassis with color-coded tubes.", "caption": "CAD model of the tubular chassis prototype." }
+      ]
+    },
+    {
+      "id": "proj-tcc",
+      "tray": 8,
+      "short": "P2",
+      "year": "2026",
+      "title": "Incompressible flows with heat transfer",
+      "where": "Undergraduate thesis",
+      "problem": "Model incompressible flows with natural and forced convection.",
+      "approach": "I wrote a C program based on the MAC and projection methods to solve the balance equations and analyze the results.",
+      "tools": ["C", "MAC / Projection method", "Natural convection", "Forced convection", "ParaView"],
+      "result": "This work forms the basis of my undergraduate thesis, which I’m preparing for submission.",
+      "images": [
+        { "img": "cfd-conveccao-natural", "labels": "cfd-conveccao-natural-en", "alt": "Five snapshots of the temperature field from 0.5 to 10 seconds show a hot plume rising from a heated square obstacle and becoming unstable.", "caption": "Temperature field during natural convection (0.5 to 10 s)." }
+      ]
+    },
+    {
+      "id": "proj-gotas",
+      "tray": 10,
+      "short": "P1",
+      "year": "2024",
+      "title": "Droplet size distribution using computer vision",
+      "where": "LabCAF-UFU · Petrobras partnership",
+      "problem": "Researchers had to count droplets by hand in microscope images of emulsions.",
+      "approach": "I built a Python program using OpenCV to process the images, detect, count and measure droplets, and calculate the droplet size distribution.",
+      "tools": ["Python", "OpenCV", "NumPy", "Optical microscopy"],
+      "result": "The program replaced manual sample analysis and contributed to published papers.",
+      "images": [
+        { "img": "gotas-deteccao-opencv", "alt": "Microscope image of an emulsion with red outlines around the detected droplets.", "caption": "Automatically detected droplets outlined in red." },
+        { "img": "gotas-distribuicao", "labels": "gotas-distribuicao-en", "alt": "Histogram of bubble counts by size in micrometers, with a fitted normal curve.", "caption": "Size distribution with a fitted normal curve." }
+      ]
+    }
+  ]
+}

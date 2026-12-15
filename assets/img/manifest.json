@@ -4,7 +4,7 @@
     "h": 1284,
     "smw": 763,
     "smh": 800,
-    "color": "#9a9ea9"
+    "color": "#c8d8f8"
   },
   "contato-formula-sae": {
     "w": 1600,
@@ -174,5 +174,68 @@
     "smh": 565,
     "color": "#f7f7f7"
   },
-  "_webp": true
+  "_webp": true,
+  "filtrado": {
+    "w": 511,
+    "h": 913,
+    "smw": 448,
+    "smh": 800,
+    "color": "#080808"
+  },
+  "microscopia": {
+    "w": 896,
+    "h": 1600,
+    "smw": 448,
+    "smh": 800,
+    "color": "#080808"
+  },
+  "carro-cad": {
+    "w": 800,
+    "h": 588,
+    "smw": 800,
+    "smh": 588,
+    "color": "#e8e8e8"
+  },
+  "livro-turbulencia": {
+    "w": 1092,
+    "h": 977,
+    "smw": 800,
+    "smh": 716,
+    "color": "#f8f8f8"
+  },
+  "semat": {
+    "w": 896,
+    "h": 1600,
+    "smw": 448,
+    "smh": 800,
+    "color": "#9898a8"
+  },
+  "deteccao-gotas": {
+    "w": 1275,
+    "h": 712,
+    "smw": 800,
+    "smh": 447,
+    "color": "#f80808"
+  },
+  "cobeqic-2024": {
+    "w": 1200,
+    "h": 1288,
+    "smw": 745,
+    "smh": 800,
+    "color": "#8898a8"
+  },
+  "rigidez": {
+    "w": 330,
+    "h": 467,
+    "smw": 330,
+    "smh": 467,
+    "color": "#e8e8e8"
+  },
+  "prototipo-chassi": {
+    "w": 725,
+    "h": 539,
+    "smw": 725,
+    "smh": 539,
+    "color": "#e8e8e8"
+  }
 }

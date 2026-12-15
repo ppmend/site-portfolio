@@ -1,0 +1,122 @@
+{
+  "intro": "Streams from different sources come together in the mixer. The treater vents unwanted gases, and the clean stream continues to the column. Each valve along the line marks a chapter of my experience.",
+  "items": [
+    {
+      "id": "exp-lamau",
+      "period": "05/2026 – present",
+      "start": "2026-05",
+      "org": "Tadarida E-Racing — LAMAU/UFU (Formula SAE)",
+      "role": "Engineering team member — chassis, bodywork and aerodynamics",
+      "countsAsTeam": true,
+      "points": [
+        "Designed, simulated and built a tubular SAE 1020 steel chassis. My work included cutting tubes, building jigs, assembling, welding and finishing the frame.",
+        "Competed in Formula SAE Brazil in Tatuí in 2026."
+      ],
+      "photos": [
+        { "img": "lamau-competicao", "alt": "The LAMAU team at Formula SAE Brazil 2026, holding the lab flag and the nose cone of the E15 race car.", "caption": "The LAMAU team at Formula SAE Brazil 2026." },
+        { "img": "lamau-pedro", "alt": "Pedro smiles as he holds the E15 nose cone, covered in sponsor decals.", "caption": "The E15 nose cone, made by the team from carbon fiber." },
+        { "img": "lamau-carroceria", "alt": "Team members gathered around the tubular chassis with a wooden panel resting on the frame.", "caption": "Adjusting the tubular chassis." },
+        { "img": "carro-cad", "alt": "CAD model of the Formula SAE prototype showing the driver inside the color-coded tubular chassis.", "caption": "CAD model of the Formula SAE prototype." }
+      ]
+    },
+    {
+      "id": "exp-mflab",
+      "period": "03/2026 – present",
+      "start": "2026-03",
+      "org": "MFLab — Fluid Mechanics Laboratory, UFU",
+      "role": "Junior researcher — computational fluid dynamics",
+      "countsAsTeam": true,
+      "points": [
+        "Use RANS, URANS, LES and DNS to study transport phenomena and turbulence.",
+        "Develop simulators in C for incompressible and turbulent flows."
+      ],
+      "photos": [
+        { "video": "mistura", "width": 1280, "height": 396, "alt": "Simulation of a mixing layer developing between two fluid streams.", "caption": "Evolution of a mixing layer." },
+        { "img": "livro-turbulencia", "alt": "Cover of Pedro Paulo Nogueira Mendonça’s solutions manual for the book Escoamentos Turbulentos, with an illustration of vortices.", "caption": "Solutions manual for Escoamentos Turbulentos (Turbulent Flows), in progress at MFLab." }
+      ]
+    },
+    {
+      "id": "exp-monitorias",
+      "period": "06/2024 – 08/2026",
+      "start": "2024-06",
+      "org": "Federal University of Uberlândia",
+      "role": "Undergraduate teaching assistant",
+      "points": [
+        "Transport Phenomena I / Fluid Mechanics — May to August 2026.",
+        "Chemical Kinetics — November 2025 to March 2026.",
+        "General Physics II — June to November 2024."
+      ],
+      "photos": [
+        { "img": "monitoria-mecflu", "alt": "Blackboard showing the derivation of shear stress and power for a rotating cylinder in a fluid, using μ, Ω, R and L.", "caption": "Fluid mechanics tutorial." },
+        { "img": "monitoria-cinetica", "alt": "Blackboard showing how to integrate the reaction time to reach a conversion of X = 0.90 and calculate the reactor volume.", "caption": "Chemical kinetics tutorial." }
+      ]
+    },
+    {
+      "id": "exp-eventos",
+      "period": "2024 – 2026",
+      "start": "2024-07",
+      "org": "Conferences and science outreach",
+      "role": "Author, presenter and science communicator",
+      "points": [
+        "Wrote and presented papers at COBEQ-IC in Seropédica (2024) and Campinas (2026).",
+        "Introduced visitors to drilling fluids in 2024 and fluid mechanics in 2025 at Comunica Ciência."
+      ],
+      "photos": [
+        { "img": "cobeqic-apresentacao", "alt": "Pedro presenting a slide with the mass and energy balances of multiple-effect evaporators at the 16th COBEQ-IC.", "caption": "Presentation at the 16th COBEQ-IC (Unicamp, 2026)." },
+        { "img": "cobeqic-ufu", "alt": "UFU students in front of the banner for the 16th COBEQ-IC, held July 27–30, 2026.", "caption": "UFU delegation at the 16th COBEQ-IC." },
+        { "img": "comunica-ciencia-2025", "alt": "Pedro explaining fluid mechanics to a visitor beside a fan with ribbons and a poster on weather forecasting and Roberto Carlos’s curling free kick.", "caption": "Comunica Ciência 2025 — fluid mechanics for the public." },
+        { "img": "comunica-ciencia-2024", "alt": "Pedro wearing a UFU lab coat and speaking with a visitor at a booth with a laptop and sample bottles.", "caption": "Comunica Ciência 2024 — drilling fluids." }
+      ]
+    },
+    {
+      "id": "exp-ime",
+      "period": "01/2025 – 01/2026",
+      "start": "2025-01",
+      "org": "IME — Institute of Mathematics and Statistics, UFU",
+      "role": "Junior researcher — numerical methods and heat transfer",
+      "countsAsTeam": true,
+      "points": [
+        "Implemented numerical methods in C to study heat transfer and evaluate the thermal performance of fins made of different materials.",
+        "Assessed algorithm stability, convergence and performance."
+      ],
+      "photos": [
+        { "video": "aletas", "width": 1044, "height": 600, "alt": "Numerical simulation of heat transfer in fins.", "caption": "Heat transfer in fins." },
+        { "img": "semat", "alt": "Pedro beside the poster he presented on the heat equation at SEMAT.", "caption": "Poster presentation at SEMAT in 2025." }
+      ]
+    },
+    {
+      "id": "exp-pet",
+      "period": "09/2023 – 02/2026",
+      "start": "2023-09",
+      "org": "Chemical Engineering Tutorial Education Program (PET) — UFU",
+      "role": "Marketing and projects team member",
+      "countsAsTeam": true,
+      "points": [
+        "Taught short courses in mathematics, calculus, LaTeX and programming for undergraduates.",
+        "Helped plan and run the 26th Chemical Engineering Symposium, including event logistics.",
+        "Participated in the UFU na Escola school outreach project."
+      ],
+      "photos": [
+        { "img": "pet-minicurso", "alt": "Pedro teaching a full classroom of students with an exercise projected on the screen beside him.", "caption": "Teaching a short mathematics course with PET." },
+        { "img": "pet-jorneq", "alt": "Pedro and other PET members beside the banner for the 26th Chemical Engineering Symposium.", "caption": "Organizing the 26th Chemical Engineering Symposium." }
+      ]
+    },
+    {
+      "id": "exp-labcaf",
+      "period": "11/2023 – 11/2024",
+      "start": "2023-11",
+      "org": "LabCAF — Carlos H. Ataíde Fluids Laboratory, UFU · Petrobras partnership",
+      "role": "Junior researcher — drilling fluids",
+      "countsAsTeam": true,
+      "points": [
+        "Studied thermal degradation in oil well drilling fluids in a project with Petrobras.",
+        "Wrote a Python program using OpenCV to automate droplet counting and size distribution analysis, replacing manual counts.",
+        "Studied filtration and rheology in olefin-based fluids, water-based fluids and fluids containing glass beads."
+      ],
+      "photos": [
+        { "img": "deteccao-gotas", "alt": "Microscope image of an emulsion, with red outlines marking the droplets identified by the algorithm.", "caption": "Automated droplet detection with OpenCV." },
+        { "img": "cobeqic-2024", "alt": "Pedro pointing to a slide about well drilling during his presentation at the 15th COBEQ-IC.", "caption": "Presentation at the 15th COBEQ-IC in Seropédica in 2024." }
+      ]
+    }
+  ]
+}

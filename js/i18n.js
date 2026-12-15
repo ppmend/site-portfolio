@@ -25,15 +25,11 @@ function readPref() {
 export async function initI18n() {
   lang = readPref();
   try {
-    const r = await fetch(`data/i18n/${lang}.json`);
+    const r = await fetch(new URL(`../data/i18n/${lang}.json`, import.meta.url));
     dict = r.ok ? await r.json() : {};
   } catch { dict = {}; }
   document.documentElement.lang = lang === 'pt' ? 'pt-BR' : 'en';
   applyI18n();
-  if (lang !== 'pt' && dict['ui.enNote']) {
-    document.querySelector('#main')?.insertAdjacentHTML('afterbegin',
-      `<p class="lang-note" lang="en">${dict['ui.enNote']}</p>`);
-  }
   const btn = document.querySelector('#btn-lang');
   if (btn) {
     btn.textContent = lang === 'pt' ? 'EN' : 'PT';
@@ -41,7 +37,7 @@ export async function initI18n() {
     btn.addEventListener('click', () => {
       const next = lang === 'pt' ? 'en' : 'pt';
       try { localStorage.setItem('lang', next); } catch { /* ok */ }
-      const u = new URL(location.href); u.searchParams.delete('lang');
+      const u = new URL(location.href); u.searchParams.set('lang', next);
       location.href = u.toString();
     });
   }

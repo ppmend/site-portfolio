@@ -7,6 +7,7 @@ import { initHero } from './pfd-hero.js';
 import { loadData, renderAll } from './data-loader.js';
 import { initScrollEngine } from './scroll-engine.js';
 import { initMinimap } from './minimap.js';
+import { initMusic, initVideos } from './media.js';
 import { initLightbox } from './lightbox.js';
 
 document.documentElement.classList.add('js');
@@ -78,12 +79,13 @@ function banner() {
         └──┘      ╰─╯   ╰──╯  treater  │══│        │
                                        ╰──╯ ──(⚙)──▼── MCB`;
   console.log(`%c${art}`, 'font-family:monospace;color:#1F4E9E');
-  console.log('%cOlá, recrutador(a)! Curioso com o código? Vamos conversar → ppjmendonca@ufu.br',
+  console.log(`%c${t('ui.console', 'Olá, recrutador(a)! Curioso com o código? Vamos conversar')} → ppjmendonca@ufu.br`,
     'font:600 13px "IBM Plex Mono",monospace;color:#C2410C');
 }
 
 async function boot() {
   await initI18n();
+  initMusic();
   initHero();
   const D = await loadData();
   renderAll(D);
@@ -92,6 +94,7 @@ async function boot() {
     const el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (el) el.scrollIntoView({ behavior: 'instant' });
   }
+  initVideos();
   initLightbox();
   const updateMini = initMinimap();
   initScrollEngine({ onSection: updateMini });

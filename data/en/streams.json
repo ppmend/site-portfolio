@@ -1,0 +1,25 @@
+{
+  "note": "Stream table in the style of Seider. Stream numbers match the diamonds in the process flow diagram (STREAMS in js/pfd-hero.js).",
+  "items": [
+    { "n": 1, "from": "FEED", "to": "E-101", "carries": "Profile — curiosity and education", "href": "#perfil" },
+    { "n": 2, "from": "E-101", "to": "V-101", "carries": "About me — the heated feed", "href": "#sobre" },
+    { "n": 3, "from": "V-101", "to": "T-101", "carries": "Vapor phase — computational work", "href": "#atuacao" },
+    { "n": 4, "from": "V-101", "to": "M-101", "carries": "Liquid phase — lab and workshop", "href": "#atuacao" },
+    { "n": 5, "from": "T-101", "to": "HCl", "carries": "Overhead gas — venting what we no longer need", "href": "#atuacao" },
+    { "n": 6, "from": "T-101", "to": "M-101", "carries": "Three areas of expertise absorbed into one stream", "href": "#atuacao" },
+    { "n": 7, "from": "M-101", "to": "V-102", "carries": "Experience — blending different backgrounds", "href": "#trajetoria" },
+    { "n": 8, "from": "V-102", "to": "HCl", "carries": "Vent — refining my skills with each cycle", "href": "#trajetoria" },
+    { "n": 9, "from": "V-102", "to": "T-102", "carries": "Experience after treatment, ready for the column", "href": "#trajetoria" },
+    { "n": 10, "from": "T-102", "to": "E-102", "carries": "Overhead vapor — my most refined work", "href": "#projetos" },
+    { "n": 11, "from": "E-102", "to": "S-101", "carries": "Condensate — results on paper", "href": "#publicacoes" },
+    { "n": 12, "from": "S-101", "to": "T-102", "carries": "Reflux — each paper informs the next project", "href": "#projetos" },
+    { "n": 13, "from": "S-101", "to": "BENZENE", "carries": "Publications", "href": "#publicacoes" },
+    { "n": 14, "from": "T-102", "to": "E-103", "carries": "Column bottoms — the fundamentals", "href": "#projetos" },
+    { "n": 15, "from": "E-103", "to": "T-102", "carries": "Boilup — energy returned to the column", "href": "#projetos" },
+    { "n": 16, "from": "E-103", "to": "E-104", "carries": "A warm stream on its way to the contact section", "href": "#contato" },
+    { "n": 17, "from": "E-104", "to": "P-101", "carries": "Cooled down for a calm, direct conversation", "href": "#contato" },
+    { "n": 18, "from": "P-101", "to": "S-102", "carries": "Pumped straight to you", "href": "#contato" },
+    { "n": 19, "from": "S-102", "to": "MCB", "carries": "Contact — let’s talk", "href": "#contato" },
+    { "n": 20, "from": "S-102", "to": "T-101", "carries": "Recycle — one conversation leads to the next", "href": "#perfil" }
+  ]
+}

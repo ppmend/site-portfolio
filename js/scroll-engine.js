@@ -64,22 +64,33 @@ export function initScrollEngine({ onSection } = {}) {
   const absCam = document.querySelector('.cam[data-cam="atuacao"]');
   const areas = [...document.querySelectorAll('.area[data-zone]')];
   if (absCam && areas.length) {
-    const seen = new Set();
-    const io = new IntersectionObserver((ents) => {
-      ents.forEach((e) => {
-        const z = Number(e.target.dataset.zone);
-        if (e.isIntersecting) {
-          seen.add(z);
-          areas.forEach((a) => a.classList.toggle('is-active', a === e.target));
-          absCam.querySelectorAll('.zone-fill').forEach((r) => {
-            const rz = Number(r.dataset.zone);
-            r.classList.toggle('is-filled', rz <= Math.max(...seen));
-            r.classList.toggle('is-now', rz === z);
-          });
-        }
+    const beds = absCam.querySelectorAll('.zone-fill');
+    let active;
+    const updateBeds = () => {
+      const line = innerHeight * .45;
+      const current = areas.findLast((area) => area.getBoundingClientRect().top <= line);
+      if (current === active) return;
+      active?.classList.remove('is-active');
+      active = current;
+      active?.classList.add('is-active');
+      const zone = Number(active?.dataset.zone || 0);
+      beds.forEach((bed) => {
+        const n = Number(bed.dataset.zone);
+        bed.classList.toggle('is-filled', n <= zone);
+        bed.classList.toggle('is-now', n === zone);
       });
-    }, { rootMargin: '-35% 0px -45% 0px' });
-    areas.forEach((a) => io.observe(a));
+    };
+    // Um salto de página pode atravessar uma zona inteira entre duas notificações
+    // do IntersectionObserver. Consulte a posição final uma vez por quadro.
+    let frame = 0;
+    const schedule = () => {
+      if (frame) return;
+      frame = requestAnimationFrame(() => { frame = 0; updateBeds(); });
+    };
+    addEventListener('scroll', schedule, { passive: true });
+    addEventListener('resize', schedule);
+    new ResizeObserver(schedule).observe(document.querySelector('#areas'));
+    updateBeds();
   }
 
   /* 6. coluna: prato ativo */

@@ -12,7 +12,7 @@ $mime = @{
   '.json' = 'application/json; charset=utf-8'; '.svg' = 'image/svg+xml'; '.png' = 'image/png'; '.jpg' = 'image/jpeg'
   '.jpeg' = 'image/jpeg'; '.webp' = 'image/webp'; '.pdf' = 'application/pdf'; '.ico' = 'image/x-icon'
   '.webmanifest' = 'application/manifest+json'; '.txt' = 'text/plain; charset=utf-8'; '.xml' = 'application/xml'
-  '.woff2' = 'font/woff2'
+  '.woff2' = 'font/woff2'; '.mp4' = 'video/mp4'; '.mp3' = 'audio/mpeg'
 }
 $l = New-Object System.Net.HttpListener
 $l.Prefixes.Add("http://127.0.0.1:$Port/")
@@ -25,7 +25,7 @@ try {
       $rel = [Uri]::UnescapeDataString($req.Url.AbsolutePath).TrimStart('/')
       if ($rel -eq '') { $rel = 'index.html' }
       $path = [IO.Path]::GetFullPath((Join-Path $root $rel))
-      if (-not $path.StartsWith($root)) { $res.StatusCode = 403; continue }
+      if ($path -ne $root -and -not $path.StartsWith($root + '\', [StringComparison]::OrdinalIgnoreCase)) { $res.StatusCode = 403; continue }
 
       if ($req.HttpMethod -eq 'PUT') {
         $okPut = $AllowWebpWrite -and ($rel -match '^assets/img/[a-z0-9-]+\.webp$' -or $rel -eq 'assets/img/manifest.json')
@@ -43,9 +43,38 @@ try {
       $res.ContentType = if ($mime[$ext]) { $mime[$ext] } else { 'application/octet-stream' }
       $res.Headers.Add('X-Content-Type-Options', 'nosniff')
       $res.Headers.Add('Cache-Control', 'no-cache')
-      $bytes = [IO.File]::ReadAllBytes($path)
-      $res.ContentLength64 = $bytes.Length
-      if ($req.HttpMethod -ne 'HEAD') { $res.OutputStream.Write($bytes, 0, $bytes.Length) }
-    } catch { $res.StatusCode = 500 } finally { $res.Close() }
+      $file = [IO.File]::OpenRead($path)
+      try {
+        $start = 0L; $end = $file.Length - 1
+        if ($ext -in '.mp3','.mp4') {
+          $res.Headers.Add('Accept-Ranges', 'bytes')
+          if ($req.Headers['Range'] -match '^bytes=(\d+)-(\d*)$') {
+            $start = [long]$Matches[1]
+            if ($Matches[2]) { $end = [Math]::Min($end, [long]$Matches[2]) }
+            if ($start -gt $end) {
+              $res.StatusCode = 416
+              $res.Headers.Add('Content-Range', "bytes */$($file.Length)")
+              continue
+            }
+            # Limita a resposta parcial para intercalar áudio e recursos da página.
+            $end = [Math]::Min($end, $start + 1048575L)
+            $res.StatusCode = 206
+            $res.Headers.Add('Content-Range', "bytes $start-$end/$($file.Length)")
+          }
+        }
+        $left = $end - $start + 1
+        $res.ContentLength64 = $left
+        if ($req.HttpMethod -eq 'HEAD') { continue }
+        $file.Position = $start
+        $buffer = New-Object byte[] 65536
+        while ($left -gt 0) {
+          $count = $file.Read($buffer, 0, [Math]::Min(65536L, $left))
+          if ($count -eq 0) { break }
+          $res.OutputStream.Write($buffer, 0, $count)
+          $left -= $count
+        }
+      } finally { $file.Dispose() }
+    } catch [System.Net.HttpListenerException] { # cliente interrompeu a reprodução
+    } catch { Write-Warning $_; try { $res.StatusCode = 500 } catch {} } finally { $res.Close() }
   }
 } finally { $l.Stop() }

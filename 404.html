@@ -5,14 +5,19 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="robots" content="noindex">
   <meta name="color-scheme" content="light">
-  <title>404 — Corrente não encontrada · P. P. N. Mendonça</title>
-  <link rel="icon" href="/assets/svg/favicon.svg" type="image/svg+xml">
+  <base href="/">
+  <script>
+    if (location.hostname === 'ppmend.github.io') document.querySelector('base').href = '/site-portfolio/';
+  </script>
+  <script type="module" src="js/error.js"></script>
+  <title data-i18n="error.title">404 — Corrente não encontrada · P. P. N. Mendonça</title>
+  <link rel="icon" href="assets/svg/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;600&family=IBM+Plex+Sans:wght@400;700&family=Caveat:wght@600&display=swap">
-  <link rel="stylesheet" href="/css/tokens.css">
-  <link rel="stylesheet" href="/css/base.css">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/base.css">
   <style>
     main { min-height: 100vh; display: grid; place-content: center; gap: 1.2rem; padding: 2rem var(--gutter); max-width: 760px; margin: 0 auto; }
-    .plate { display: inline-flex; border: 1.5px solid var(--ink); background: #fff; font: 600 .78rem/1 var(--f-mono); letter-spacing: .06em; width: max-content; }
+    .plate { display: inline-flex; border: 1.5px solid var(--ink); background: #fff; font: 600 .78rem/1 var(--f-mono); letter-spacing: .06em; width: fit-content; max-width: 100%; align-items: center; }
     .plate b { background: var(--hot); color: #fff; padding: .5rem .6rem; } .plate span { padding: .5rem .7rem; }
     h1 { font-size: clamp(2.2rem, 1.6rem + 3vw, 3.6rem); }
     svg { width: 100%; max-width: 560px; height: auto; }
@@ -26,18 +31,18 @@
 </head>
 <body>
   <main>
-    <p class="plate"><b>ERRO 404</b><span>CORRENTE NÃO ENCONTRADA</span></p>
-    <svg viewBox="0 0 560 140" role="img" aria-label="Tubulação interrompida com gotas vazando">
+    <p class="plate"><b data-i18n="error.code">ERRO 404</b><span data-i18n="error.missing">CORRENTE NÃO ENCONTRADA</span></p>
+    <svg viewBox="0 0 560 140" role="img" data-i18n-attr="aria-label:error.pipe" aria-label="Tubulação interrompida com gotas vazando">
       <path class="ln" d="M10 50 H230 M330 50 H530"/>
       <path class="ln" d="M230 38 v24 M330 38 v24" />
       <path d="M530 40 l18 10 l-18 10z" fill="#111"/>
       <circle class="drip" cx="250" cy="60" r="4"/><circle class="drip" cx="280" cy="60" r="4"/><circle class="drip" cx="310" cy="60" r="4"/>
-      <text x="250" y="130" font-family="IBM Plex Mono, monospace" font-size="13" fill="#55554F">balanço não fecha: ENTRADA ≠ SAÍDA</text>
+      <text data-i18n="error.balance" x="250" y="130" font-family="IBM Plex Mono, monospace" font-size="13" fill="#55554F">balanço não fecha: ENTRADA ≠ SAÍDA</text>
     </svg>
-    <h1>Vazamento na linha.</h1>
-    <p>Esta página não está no fluxograma. A corrente principal continua inteira — volte para a planta.</p>
-    <p><a class="btn btn-hot" href="/">← Voltar ao início da planta</a></p>
-    <p class="hand">(eu prometo que o resto do balanço fecha)</p>
+    <h1 data-i18n="error.heading">Vazamento na linha.</h1>
+    <p data-i18n="error.body">Esta página não está no fluxograma. A corrente principal continua inteira — volte para a planta.</p>
+    <p><a class="btn btn-hot" href="./" data-i18n="error.back" data-i18n-attr="href:error.link">← Voltar ao início da planta</a></p>
+    <p class="hand" data-i18n="error.note">(eu prometo que o resto do balanço fecha)</p>
   </main>
 </body>
 </html>

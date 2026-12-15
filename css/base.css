@@ -93,6 +93,5 @@ kbd { font-size: .85em; border: 1px solid var(--ink); border-bottom-width: 2px; 
 .zones-r { right: 0; border-left: 1px solid rgba(0, 0, 0, .18); }
 @media (max-width: 760px) { .sheet-zones { display: none; } }
 
-.lang-note { max-width: 1800px; margin: 10px auto 0; padding: .5rem max(var(--gutter), 26px); font: 400 .8rem/1.4 var(--f-mono); color: var(--muted); }
 .noscript { max-width: var(--maxw); margin: 2rem auto; padding: 0 var(--gutter); }
 .noscript h2 { margin: 1rem 0 .5rem; } .noscript h3 { margin: 1rem 0 .3rem; } .noscript ul { padding-left: 1.2rem; }
